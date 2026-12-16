@@ -1,0 +1,126 @@
+{
+  "title": {
+    "tagline": "The only approach to website copywriting that uses ==movie magic== to move visitors into action.",
+    "written_by": "Written by",
+    "author": "Drew",
+    "read_link": "Read"
+  },
+  "comic": {
+    "scene": "Ext. beach",
+    "headline": "The inspiration...",
+    "caption": "Meanwhile, on the beach...",
+    "bubbles": [
+      "What's **this?**",
+      "We read **every** screenwriting book. Even *Save the Cat!*",
+      "Then we pointed the **best parts** at websites.",
+      "Why **screen­writing?**",
+      "Characters are personas. Scenes are pages. The end? **Conversion.**",
+      "But it only works if people **feel** something."
+    ]
+  },
+  "genres": {
+    "scene": "Int. restaurant",
+    "headline": "How do you want visitors to feel?",
+    "note": "Same made-up vet clinic, five different movies.",
+    "samples": {
+      "action": {
+        "headline": "Every second counts. Our team is already moving.",
+        "button": "Get help now"
+      },
+      "drama": {
+        "headline": "Every pet has a story. We’re here for the next chapter.",
+        "button": "Meet our vets"
+      },
+      "romance": {
+        "headline": "You’d do anything for them. So would we.",
+        "button": "Book a visit"
+      },
+      "comedy": {
+        "headline": "We’ve seen what your dog ate. Nothing surprises us.",
+        "button": "Book a visit"
+      },
+      "horror": {
+        "headline": "That limp isn’t going to fix itself.",
+        "button": "Book a checkup"
+      }
+    }
+  },
+  "prompts": {
+    "scene": "Int. attic",
+    "headline": "Write a whole website in 12 prompts.",
+    "download_button": "Download pack #1",
+    "cards": [
+      {
+        "act": "Act 1: Home",
+        "title": "Strong open",
+        "prompt": "Set the tone. State the theme."
+      },
+      {
+        "act": "Act 1: Home",
+        "title": "The setup",
+        "prompt": "What needs fixing?"
+      },
+      {
+        "act": "Act 1: Home",
+        "title": "Catalyst",
+        "prompt": "The big change."
+      },
+      {
+        "act": "Act 1: Home",
+        "title": "Debate",
+        "prompt": "But are you sure?"
+      },
+      {
+        "act": "Act 1: Home",
+        "title": "Challenge",
+        "prompt": "The call to action."
+      },
+      {
+        "act": "Act 2: Interiors",
+        "title": "Fun & games",
+        "prompt": "Cue the montage."
+      },
+      {
+        "act": "Act 2: Interiors",
+        "title": "Midpoint",
+        "prompt": "An emotional high, or low."
+      },
+      {
+        "act": "Act 2: Interiors",
+        "title": "Bad guys close in",
+        "prompt": "The calm before the storm."
+      },
+      {
+        "act": "Act 2: Interiors",
+        "title": "Rock bottom",
+        "prompt": "The darkest hour."
+      },
+      {
+        "act": "Act 2: Interiors",
+        "title": "See the light",
+        "prompt": "We have the solution."
+      },
+      {
+        "act": "Act 3: Conversion",
+        "title": "Final push",
+        "prompt": "Proof and evidence."
+      },
+      {
+        "act": "Act 3: Conversion",
+        "title": "Big finish",
+        "prompt": "One clear next step."
+      }
+    ]
+  },
+  "cta": {
+    "scene": "Ext. racetrack",
+    "headline": "Don't like to write? You don't have to.",
+    "button": "Work with us",
+    "button_link": "https://glidedesign.com/",
+    "proof": "850+ completed projects. 20+ years in business. Certified B Corporation."
+  },
+  "credits": {
+    "inspired_by": "Inspired by *Save the Cat!*, Dan Harmon's Story Circle, Roger Ebert's \"empathy machine\" concept, and plenty more.",
+    "fine_print": "A GLIDE production · No cats were harmed in the making of this website."
+  }
+}

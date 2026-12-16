@@ -1,0 +1,147 @@
+content:
+  - name: copy
+    label: Site copy
+    type: file
+    path: content/copy.json
+    fields:
+      - name: title
+        label: Title page
+        type: object
+        fields:
+          - name: tagline
+            label: Tagline
+            type: text
+            description: 'Wrap words in ==double equals== for the highlighter, **double asterisks** for bold, *asterisks* for italics.'
+          - name: written_by
+            label: Credit label
+            type: string
+          - name: author
+            label: Author
+            type: string
+          - name: read_link
+            label: Scroll link
+            type: string
+      - name: comic
+        label: 2. Comic strip (beach)
+        type: object
+        fields:
+          - name: scene
+            label: Scene heading
+            type: string
+            description: 'Leave off "- day" or "- night". The Day/Night switch adds it.'
+          - name: headline
+            label: Headline
+            type: string
+          - name: caption
+            label: First panel caption
+            type: string
+          - name: bubbles
+            label: Speech bubbles (one per panel, in order)
+            type: string
+            list: true
+            description: '**Bold** and *italics* work here. Keep it to six bubbles, one per panel.'
+      - name: genres
+        label: 3. Pick a feeling (restaurant)
+        type: object
+        fields:
+          - name: scene
+            label: Scene heading
+            type: string
+          - name: headline
+            label: Headline
+            type: string
+          - name: note
+            label: Note under the sample site
+            type: string
+          - name: samples
+            label: Sample site copy per genre
+            type: object
+            fields:
+              - name: action
+                label: Action
+                type: object
+                fields:
+                  - { name: headline, type: string }
+                  - { name: button, type: string }
+              - name: drama
+                label: Drama
+                type: object
+                fields:
+                  - { name: headline, type: string }
+                  - { name: button, type: string }
+              - name: romance
+                label: Romance
+                type: object
+                fields:
+                  - { name: headline, type: string }
+                  - { name: button, type: string }
+              - name: comedy
+                label: Comedy
+                type: object
+                fields:
+                  - { name: headline, type: string }
+                  - { name: button, type: string }
+              - name: horror
+                label: Horror
+                type: object
+                fields:
+                  - { name: headline, type: string }
+                  - { name: button, type: string }
+      - name: prompts
+        label: 4. The 12 prompts (attic)
+        type: object
+        fields:
+          - name: scene
+            label: Scene heading
+            type: string
+          - name: headline
+            label: Headline
+            type: string
+          - name: download_button
+            label: Download button
+            type: string
+          - name: cards
+            label: Index cards
+            type: object
+            list: true
+            description: 'Twelve cards, in order.'
+            fields:
+              - name: act
+                label: Act label
+                type: string
+              - name: title
+                label: Card title
+                type: string
+              - name: prompt
+                label: Prompt
+                type: string
+      - name: cta
+        label: 5. Work with us (racetrack)
+        type: object
+        fields:
+          - name: scene
+            label: Scene heading
+            type: string
+          - name: headline
+            label: Headline
+            type: string
+          - name: button
+            label: Button text
+            type: string
+          - name: button_link
+            label: Button link
+            type: string
+            description: 'Must start with https://'
+          - name: proof
+            label: Proof line
+            type: text
+      - name: credits
+        label: Footer credits
+        type: object
+        fields:
+          - name: inspired_by
+            label: Inspired by
+            type: text
+          - name: fine_print
+            label: Fine print
+            type: string

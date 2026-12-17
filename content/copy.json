@@ -11,41 +11,34 @@
     "shots": [
       {
         "shot": "Shot 1",
-        "angle": "Wide",
-        "action": "Our hero surfs. A shark is on his tail.",
+        "angle": "Med",
+        "action": "Our hero kicks back on his board with a book. A fin circles.",
         "speaker": "",
         "line": ""
       },
       {
         "shot": "Shot 2",
-        "angle": "Med",
-        "action": "He kicks back with a book. The fin circles.",
-        "speaker": "",
-        "line": ""
-      },
-      {
-        "shot": "Shot 3",
         "angle": "Insert",
         "action": "Beach reads. All of them.",
         "speaker": "Cat (to camera)",
         "line": "I read every book on screenwriting."
       },
       {
-        "shot": "Shot 4",
+        "shot": "Shot 3",
         "angle": "CU",
         "action": "Big glasses. Very serious.",
         "speaker": "Cat",
         "line": "Why screenwriting, you ask? Because Roger Ebert called movies “empathy machines.”"
       },
       {
-        "shot": "Shot 5",
+        "shot": "Shot 4",
         "angle": "Smash in",
         "action": "The slate snaps shut like jaws.",
         "speaker": "Cat",
         "line": "And on websites, empathy is **ACTION**, baby!"
       },
       {
-        "shot": "Shot 6",
+        "shot": "Shot 5",
         "angle": "CU",
         "action": "Characters are personas. Scenes are pages. A conversion. THE END.",
         "speaker": "Cat",

@@ -33,7 +33,7 @@ content:
             label: Headline
             type: string
           - name: shots
-            label: Storyboard shots (six, in order)
+            label: Storyboard shots (five, in order)
             type: object
             list: true
             description: 'The drawings stay the same; only the notes change. Leave Speaker and Line empty for a shot with no dialogue. **Bold** gets a highlight.'

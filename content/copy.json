@@ -1,21 +1,56 @@
 {
   "title": {
     "tagline": "The only approach to website copywriting that uses ==movie magic== to move visitors into action.",
-    "written_by": "Written by",
-    "author": "Drew Lyon",
+    "written_by": "By",
+    "author": "DREW @ GLIDE",
     "read_link": "Read"
   },
   "comic": {
     "scene": "Ext. beach",
     "headline": "The inspiration...",
-    "caption": "Meanwhile, on the beach...",
-    "bubbles": [
-      "What's **this?**",
-      "We read **every** screenwriting book. Even *Save the Cat!*",
-      "Then we pointed the **best parts** at websites.",
-      "Why **screen­writing?**",
-      "Characters are personas. Scenes are pages. The end? **Conversion.**",
-      "But it only works if people **feel** something."
+    "shots": [
+      {
+        "shot": "Shot 1",
+        "angle": "Wide",
+        "action": "Our hero surfs. A shark is on his tail.",
+        "speaker": "",
+        "line": ""
+      },
+      {
+        "shot": "Shot 2",
+        "angle": "Med",
+        "action": "He kicks back with a book. The fin circles.",
+        "speaker": "",
+        "line": ""
+      },
+      {
+        "shot": "Shot 3",
+        "angle": "Insert",
+        "action": "Beach reads. All of them.",
+        "speaker": "Cat (to camera)",
+        "line": "I read every book on screenwriting."
+      },
+      {
+        "shot": "Shot 4",
+        "angle": "CU",
+        "action": "Big glasses. Very serious.",
+        "speaker": "Cat",
+        "line": "Why screenwriting, you ask? Because Roger Ebert called movies “empathy machines.”"
+      },
+      {
+        "shot": "Shot 5",
+        "angle": "Smash in",
+        "action": "The slate snaps shut like jaws.",
+        "speaker": "Cat",
+        "line": "And on websites, empathy is **ACTION**, baby!"
+      },
+      {
+        "shot": "Shot 6",
+        "angle": "CU",
+        "action": "Characters are personas. Scenes are pages. A conversion. THE END.",
+        "speaker": "Cat",
+        "line": "It all **CLICKS**, man!"
+      }
     ]
   },
   "genres": {

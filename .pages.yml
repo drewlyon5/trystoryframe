@@ -13,7 +13,7 @@ content:
             type: text
             description: 'Wrap words in ==double equals== for the highlighter, **double asterisks** for bold, *asterisks* for italics.'
           - name: written_by
-            label: Credit label
+            label: Byline label
             type: string
           - name: author
             label: Author
@@ -22,7 +22,7 @@ content:
             label: Scroll link
             type: string
       - name: comic
-        label: 2. Comic strip (beach)
+        label: 2. Storyboards (beach)
         type: object
         fields:
           - name: scene
@@ -32,14 +32,27 @@ content:
           - name: headline
             label: Headline
             type: string
-          - name: caption
-            label: First panel caption
-            type: string
-          - name: bubbles
-            label: Speech bubbles (one per panel, in order)
-            type: string
+          - name: shots
+            label: Storyboard shots (six, in order)
+            type: object
             list: true
-            description: '**Bold** and *italics* work here. Keep it to six bubbles, one per panel.'
+            description: 'The drawings stay the same; only the notes change. Leave Speaker and Line empty for a shot with no dialogue. **Bold** gets a highlight.'
+            fields:
+              - name: shot
+                label: Shot label
+                type: string
+              - name: angle
+                label: Camera angle
+                type: string
+              - name: action
+                label: Action note
+                type: text
+              - name: speaker
+                label: Speaker
+                type: string
+              - name: line
+                label: Line
+                type: text
       - name: genres
         label: 3. Pick a feeling (restaurant)
         type: object

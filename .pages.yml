@@ -45,28 +45,28 @@ content:
                 label: Camera angle
                 type: string
               - name: speaker
-                label: Speaker (optional)
+                label: Speaker
                 type: string
-                description: 'Shown small above the dialogue. Optional.'
+                description: 'Character name in the script column, e.g. SISKEL (V.O.).'
               - name: line
-                label: Dialogue (top of the board)
+                label: Dialogue
                 type: text
-                description: 'Keep it short. Each new line starts a new row. **Bold** turns a word the tone color.'
+                description: 'Shown in the script column beside the board. **Bold** gets a highlight.'
               - name: speaker2
                 label: Second speaker (optional)
                 type: string
               - name: line2
-                label: Second dialogue (right side of the board)
+                label: Second dialogue
                 type: string
                 description: 'Optional.'
               - name: fx
-                label: Sound effect (big handwritten text on the board)
+                label: Accent text on the board
                 type: string
-                description: 'Optional. For example ACTION! or CLICK.'
+                description: 'Optional. Big handwritten word on the drawing, e.g. ACTION! or CLICK.'
               - name: action
                 label: Stage direction (beside the board)
                 type: text
-                description: 'Describe the action, not the dialogue.'
+                description: 'What happens in the shot. Shown above the dialogue in the script column.'
           - name: fin
             label: Closing line
             type: string

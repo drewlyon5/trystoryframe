@@ -12,12 +12,12 @@
       {
         "shot": "Shot 1",
         "angle": "Wide",
-        "speaker": "Siskel (V.O.)",
-        "line": "**EVERY** book on screenwriting. Why screenwriting, you ask?",
+        "speaker": "",
+        "line": "**EVERY** book on screenwriting. Whyyyy, you ask?",
         "speaker2": "",
         "line2": "",
         "fx": "DUN NUH",
-        "action": "Our hero read the whole pile, then dozed off on his surfboard. A shark circles. Not great… whiter’s block again."
+        "action": "Tired from all the reading, our hero dozes. Meanwhile, a shark circles. Uh-oh, GREAT WHITEr’s block."
       },
       {
         "shot": "Shot 2",
@@ -27,7 +27,7 @@
         "speaker2": "Siskel",
         "line2": "**AHHH.** Empathy drives–",
         "fx": "",
-        "action": "He dreams he’s on Siskel & Ebert…"
+        "action": "Sound asleep, our hero dreams he’s on Siskel & Ebert."
       },
       {
         "shot": "Shot 3",
@@ -37,17 +37,17 @@
         "speaker2": "",
         "line2": "",
         "fx": "ACTION!",
-        "action": "Still dreaming: a film slate with teeth is about to snap shut on him."
+        "action": "A film slate with teeth snaps shut, waking our hero."
       },
       {
         "shot": "Shot 4",
         "angle": "Med",
-        "speaker": "Siskel",
-        "line": "On websites, characters are personas, scenes are pages, conversion is–",
+        "speaker": "",
+        "line": "On websites… characters are personas, scenes pages, conversion is–",
         "speaker2": "",
         "line2": "",
         "fx": "",
-        "action": "He wakes. The shark closes in! Frantically, he uses his mouse to shop online."
+        "action": "The shark closes in! Frantically, our hero shops online with his mouse."
       },
       {
         "shot": "Shot 5",
@@ -56,8 +56,8 @@
         "line": "",
         "speaker2": "",
         "line2": "",
-        "fx": "CLICK",
-        "action": "Closer up: the website button."
+        "fx": "A CLICK!",
+        "action": "CLOSE UP on website button. Buy now!"
       },
       {
         "shot": "Shot 6",
@@ -66,7 +66,7 @@
         "line": "",
         "speaker2": "",
         "line2": "",
-        "fx": "WOOOHOOOO",
+        "fx": "WOOO\nHOOOOO",
         "action": "Our hero rides to freedom! MUSIC: Blur, “Song 2.”"
       }
     ],

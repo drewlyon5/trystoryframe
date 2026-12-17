@@ -47,26 +47,26 @@ content:
               - name: speaker
                 label: Speaker
                 type: string
-                description: 'Character name in the script column, e.g. SISKEL (V.O.).'
+                description: 'Optional. Small name above the dialogue on the board.'
               - name: line
-                label: Dialogue
+                label: Dialogue (on the board)
                 type: text
-                description: 'Shown in the script column beside the board. **Bold** gets a highlight.'
+                description: 'Keep it short. **Bold** turns a word the tone color.'
               - name: speaker2
                 label: Second speaker (optional)
                 type: string
               - name: line2
-                label: Second dialogue
+                label: Second dialogue (right side of the board)
                 type: string
                 description: 'Optional.'
               - name: fx
                 label: Accent text on the board
-                type: string
-                description: 'Optional. Big handwritten word on the drawing, e.g. ACTION! or CLICK.'
+                type: text
+                description: 'Optional. Big handwritten word on the drawing, e.g. ACTION! A new line stacks it.'
               - name: action
                 label: Stage direction (beside the board)
                 type: text
-                description: 'What happens in the shot. Shown above the dialogue in the script column.'
+                description: 'What happens in the shot. Shown beside the board.'
           - name: fin
             label: Closing line
             type: string

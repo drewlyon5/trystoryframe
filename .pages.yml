@@ -36,7 +36,7 @@ content:
             label: Storyboard shots (five, in order)
             type: object
             list: true
-            description: 'The drawings stay the same; only the notes change. Leave Speaker and Line empty for a shot with no dialogue. **Bold** gets a highlight.'
+            description: 'The drawings stay the same; only the words change.'
             fields:
               - name: shot
                 label: Shot label
@@ -44,14 +44,12 @@ content:
               - name: angle
                 label: Camera angle
                 type: string
-              - name: action
-                label: Action note
-                type: text
-              - name: speaker
-                label: Speaker
-                type: string
               - name: line
-                label: Line
+                label: Dialogue on the board
+                type: string
+                description: 'Short and punchy, about 30 characters. **Bold** turns a word the tone color.'
+              - name: action
+                label: Stage direction (beside the board)
                 type: text
       - name: genres
         label: 3. Pick a feeling (restaurant)

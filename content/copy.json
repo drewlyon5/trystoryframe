@@ -12,18 +12,20 @@
       {
         "shot": "Shot 1",
         "angle": "Wide",
-        "speaker": "",
-        "line": "I read **EVERY** book on screenwriting. Why screenwriting, you ask…",
+        "speaker": "Siskel (V.O.)",
+        "line": "**EVERY** book on screenwriting. Why screenwriting, you ask?",
+        "speaker2": "",
         "line2": "",
         "fx": "DUN NUH",
-        "action": "Our hero is half asleep on a surfboard. A shark circles. Not great… whiter’s block again."
+        "action": "Our hero read the whole pile, then dozed off on his surfboard. A shark circles. Not great… whiter’s block again."
       },
       {
         "shot": "Shot 2",
         "angle": "Dream",
         "speaker": "Ebert",
         "line": "Movies are **empathy machines.**",
-        "line2": "**AHHHH.** On websites, empathy drives–",
+        "speaker2": "Siskel",
+        "line2": "**AHHH.** Empathy drives–",
         "fx": "",
         "action": "He dreams he’s on Siskel & Ebert…"
       },
@@ -32,6 +34,7 @@
         "angle": "Dream · smash in",
         "speaker": "",
         "line": "",
+        "speaker2": "",
         "line2": "",
         "fx": "ACTION!",
         "action": "Still dreaming: a film slate with teeth is about to snap shut on him."
@@ -40,7 +43,8 @@
         "shot": "Shot 4",
         "angle": "Med",
         "speaker": "",
-        "line": "Characters are personas. Scenes are pages. Conversion is–",
+        "line": "On websites, characters are personas, scenes are pages, conversion is–",
+        "speaker2": "",
         "line2": "",
         "fx": "",
         "action": "He wakes. The shark closes in! Frantically, he uses his mouse to shop online."
@@ -50,6 +54,7 @@
         "angle": "Closer up",
         "speaker": "",
         "line": "",
+        "speaker2": "",
         "line2": "",
         "fx": "CLICK",
         "action": "Closer up: the website button."
@@ -59,6 +64,7 @@
         "angle": "Hard cut",
         "speaker": "",
         "line": "",
+        "speaker2": "",
         "line2": "",
         "fx": "WOOOHOOOO",
         "action": "Our hero rides to freedom! MUSIC: Blur, “Song 2.”"

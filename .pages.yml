@@ -47,11 +47,14 @@ content:
               - name: speaker
                 label: Speaker (optional)
                 type: string
-                description: 'Shown small above the dialogue. Leave empty when the cat is talking.'
+                description: 'Shown small above the dialogue. Optional.'
               - name: line
                 label: Dialogue (top of the board)
                 type: text
                 description: 'Keep it short. Each new line starts a new row. **Bold** turns a word the tone color.'
+              - name: speaker2
+                label: Second speaker (optional)
+                type: string
               - name: line2
                 label: Second dialogue (right side of the board)
                 type: string

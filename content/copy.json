@@ -12,32 +12,37 @@
       {
         "shot": "Shot 1",
         "angle": "Med",
-        "line": "Shh. I'm reading.",
+        "line": "**SHHHH.** I'm reading.",
+        "line2": "",
         "action": "Our hero lounges on his surfboard with a book. A shark fin circles."
       },
       {
         "shot": "Shot 2",
         "angle": "Insert",
-        "line": "I read them **all.**",
-        "action": "He naps on a pile of screenwriting books. He's read every one."
+        "line": "I read **EVERY** book on screenwriting...",
+        "line2": "Why?!",
+        "action": "He naps on a pile of screenwriting books."
       },
       {
         "shot": "Shot 3",
         "angle": "CU",
-        "line": "Movies are empathy machines.",
-        "action": "Critic glasses on. Roger Ebert called movies “empathy machines.”"
+        "line": "Because Ebert said movies are “**EMPATHY MACHINES**”",
+        "line2": "",
+        "action": "Close on our hero in big critic glasses, lit by a projector beam."
       },
       {
         "shot": "Shot 4",
         "angle": "Smash in",
-        "line": "Empathy is **ACTION**, baby!",
-        "action": "SMASH IN on a slate. It snaps shut like shark jaws. On websites, empathy means action."
+        "line": "And on websites, empathy is **ACTION**.",
+        "line2": "",
+        "action": "SMASH IN on a slate. It snaps shut like shark jaws."
       },
       {
         "shot": "Shot 5",
         "angle": "CU",
-        "line": "It all **CLICKS**, man!",
-        "action": "Paw on the mouse. Characters are personas. Scenes are pages. A conversion. THE END."
+        "line": "Characters are personas. Pages, scenes.",
+        "line2": "It all **CLICKS.**",
+        "action": "His paw hits the mouse. The screen reads THE END."
       }
     ]
   },

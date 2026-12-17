@@ -45,9 +45,13 @@ content:
                 label: Camera angle
                 type: string
               - name: line
-                label: Dialogue on the board
+                label: Dialogue (top of the board)
                 type: string
-                description: 'Short and punchy, about 30 characters. **Bold** turns a word the tone color.'
+                description: 'Top of the board. Keep it short. **Bold** turns a word the tone color.'
+              - name: line2
+                label: Second dialogue (bottom right of the board)
+                type: string
+                description: 'Optional. Leave empty for none.'
               - name: action
                 label: Stage direction (beside the board)
                 type: text

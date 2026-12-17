@@ -13,10 +13,11 @@
         "shot": "Shot 1",
         "angle": "Wide",
         "speaker": "",
-        "line": "**EVERY** book on screenwriting. Whyyyy, you ask?",
+        "line": "I just read **EVERY** screenwriting book.\nWhyyyy, you ask?",
         "speaker2": "",
         "line2": "",
         "fx": "DUN NUH",
+        "fx2": "PHEW",
         "action": "Tired from all the reading, our hero dozes. Meanwhile, a shark circles. Uh-oh, GREAT WHITEr’s block."
       },
       {
@@ -27,6 +28,7 @@
         "speaker2": "Siskel",
         "line2": "**AHHH.** Empathy drives–",
         "fx": "",
+        "fx2": "",
         "action": "Sound asleep, our hero dreams he’s on Siskel & Ebert."
       },
       {
@@ -37,6 +39,7 @@
         "speaker2": "",
         "line2": "",
         "fx": "ACTION!",
+        "fx2": "",
         "action": "A film slate with teeth snaps shut, waking our hero."
       },
       {
@@ -47,6 +50,7 @@
         "speaker2": "",
         "line2": "",
         "fx": "",
+        "fx2": "",
         "action": "The shark closes in! Frantically, our hero shops online with his mouse."
       },
       {
@@ -57,6 +61,7 @@
         "speaker2": "",
         "line2": "",
         "fx": "A CLICK!",
+        "fx2": "",
         "action": "CLOSE UP on website button. Buy now!"
       },
       {
@@ -67,6 +72,7 @@
         "speaker2": "",
         "line2": "",
         "fx": "WOOO\nHOOOOO",
+        "fx2": "",
         "action": "Our hero rides to freedom! MUSIC: Blur, “Song 2.”"
       }
     ],

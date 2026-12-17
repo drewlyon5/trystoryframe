@@ -63,6 +63,10 @@ content:
                 label: Accent text on the board
                 type: text
                 description: 'Optional. Big handwritten word on the drawing, e.g. ACTION! A new line stacks it.'
+              - name: fx2
+                label: Second accent text on the board
+                type: string
+                description: 'Optional. On shot 1 this is PHEW, beside the cat.'
               - name: action
                 label: Stage direction (beside the board)
                 type: text

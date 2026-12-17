@@ -120,7 +120,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px;bor
 .acc .pop{right:calc(-1*var(--skw,120px));left:auto}
 .closebtn{position:fixed;z-index:70;left:calc(var(--l) + 14px);bottom:calc(var(--b) + 14px);display:flex;align-items:center;gap:10px;background:#fff;color:#1b1a18;border:2.5px solid #1b1a18;border-radius:14px 6px 16px 8px;padding:11px 16px;font:700 15px "Paper Mono",monospace;cursor:pointer;box-shadow:4px 4px 0 #1b1a18;transform:rotate(-2deg);transition:transform .15s}
 .closebtn b{font:700 24px/1 "Andre JT",cursive}
-.closebtn:hover{transform:rotate(0) translateX(-3px)}
+.closebtn:hover{transform:rotate(0) translateX(3px)}
 .shut .closebtn{display:none}
 .stks{display:grid;grid-template-columns:repeat(5,64px);gap:10px;margin-bottom:12px}
 .sbtn{width:64px;height:64px;border:2px solid var(--ink);border-radius:12px;background:#f6f3ff;cursor:pointer;padding:8px;display:grid;place-items:center}
@@ -174,7 +174,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px;bor
   </div>
  </div></div>
 </header>
-<button class="closebtn" id="closebtn" aria-label="Close the binder"><b>Close</b> &larr;</button>
+<button class="closebtn" id="closebtn" aria-label="Close the binder"><b>Close</b> &rarr;</button>
 <div class="acc">
  <div class="pop" id="stk" role="dialog" aria-label="Accessorize with stickers"><p id="stkTitle">Accessorize with stickers</p><div class="stks" id="stks"></div>
   <div class="pfoot"><span>Drag to place. Double-tap to peel.</span><button id="peelAll">Peel all stickers</button></div></div>
@@ -539,7 +539,7 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 .credits .cr{position:relative;display:inline-block;margin:24px 0 10px}
 .credits .paw{position:absolute;right:calc(100% + 6px);top:28%;width:66px;height:auto;transform:scaleX(-1) rotate(-8deg);transform-origin:50% 100%}
 .credits .cr:hover .paw{animation:bat .5s ease-in-out 2}
-@media(max-width:600px){.credits .paw{position:static;display:block;margin:0 auto 6px;transform:scaleX(-1) rotate(-8deg)}}
+@media(max-width:600px){.credits p.hand.cr{font-size:min(23px,calc((100vw - 100px)/11.6));white-space:nowrap;padding-left:min(50px,13vw);margin:34px auto 26px}.credits .paw{right:auto;left:0;top:auto;bottom:-16px;width:min(46px,12vw)}}
 @keyframes bat{50%{transform:scaleX(-1) rotate(-16deg) translateY(-4px)}}
 .credits .hand{font-size:28px;color:var(--ink);margin-bottom:6px}
 .credits p{margin:0 auto;max-width:44ch}

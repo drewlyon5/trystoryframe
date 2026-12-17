@@ -13,67 +13,58 @@
         "shot": "Shot 1",
         "angle": "Wide",
         "speaker": "",
-        "line": "**SHHHH**, I’m reading…",
+        "line": "**SHHHH**, I’m reading…\nEvery book on screenwriting–\nWhy screenwriting?",
         "line2": "",
-        "fx": "",
-        "action": "Our hero is half asleep on a surfboard. Uh-oh. A shark circles. Not great… whiter’s block again."
+        "fx": "DUN NUH",
+        "action": "Our hero is half asleep on a surfboard. A shark circles. Not great… whiter’s block again."
       },
       {
         "shot": "Shot 2",
-        "angle": "Insert",
-        "speaker": "",
-        "line": "Every book on screenwriting–",
-        "line2": "Why screenwriting?",
+        "angle": "Dream",
+        "speaker": "Ebert",
+        "line": "Movies are **empathy machines.**",
+        "line2": "**AHHHH.** On websites, empathy drives–",
         "fx": "",
-        "action": "His beach reads, stacked high."
+        "action": "He dreams he’s on Siskel & Ebert…"
       },
       {
         "shot": "Shot 3",
-        "angle": "Dream",
-        "speaker": "Ebert (V.O.)",
-        "line": "Movies are **empathy machines.**",
-        "line2": "",
-        "fx": "",
-        "action": "He dozes off and dreams he’s on Siskel & Ebert."
-      },
-      {
-        "shot": "Shot 4",
         "angle": "Smash in",
         "speaker": "",
-        "line": "**AHHHH.** On websites, empathy drives–",
+        "line": "",
         "line2": "",
         "fx": "ACTION!",
         "action": "A film slate with teeth is about to snap shut on him."
       },
       {
-        "shot": "Shot 5",
+        "shot": "Shot 4",
         "angle": "Med",
         "speaker": "",
         "line": "Characters are personas. Scenes are pages. Conversion is–",
         "line2": "",
         "fx": "",
-        "action": "He wakes up. The shark is still there. And closing in. Frantically, he shops online with his mouse (the one with little ears)."
+        "action": "He wakes. The shark closes in! Frantically, he uses his mouse to shop online."
       },
       {
-        "shot": "Shot 6",
-        "angle": "CU",
+        "shot": "Shot 5",
+        "angle": "Closer up",
         "speaker": "",
         "line": "",
         "line2": "",
         "fx": "CLICK",
-        "action": "Close up on the website button."
+        "action": "Closer up: the website button."
       },
       {
-        "shot": "Shot 7",
+        "shot": "Shot 6",
         "angle": "Hard cut",
         "speaker": "",
         "line": "",
         "line2": "",
         "fx": "WOOOHOOOO",
-        "action": "Our hero rides to freedom! MUSIC CUE: Blur, “Song 2.”"
+        "action": "Our hero rides to freedom! MUSIC: Blur, “Song 2.”"
       }
     ],
-    "fin": "Fin."
+    "fin": "The end."
   },
   "genres": {
     "scene": "Int. restaurant",
@@ -101,7 +92,7 @@
         "button": "Book a checkup"
       }
     },
-    "hint": "Tap one for the main feeling. Tap a second to blend in a little of another."
+    "hint": "Pick a major feeling, then an optional minor. Tap the minor again to clear it."
   },
   "prompts": {
     "scene": "Int. attic",

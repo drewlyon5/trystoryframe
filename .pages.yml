@@ -50,10 +50,10 @@ content:
                 description: 'Shown small above the dialogue. Leave empty when the cat is talking.'
               - name: line
                 label: Dialogue (top of the board)
-                type: string
-                description: 'Keep it short. **Bold** turns a word the tone color.'
+                type: text
+                description: 'Keep it short. Each new line starts a new row. **Bold** turns a word the tone color.'
               - name: line2
-                label: Second dialogue (bottom right of the board)
+                label: Second dialogue (right side of the board)
                 type: string
                 description: 'Optional.'
               - name: fx

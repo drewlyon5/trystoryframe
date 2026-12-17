@@ -353,7 +353,7 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <style>
 /* storyboards: one shot per row, notes to the right */
 .boards{display:grid;gap:34px;margin-top:10px}
-.shot{margin:0;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:8px 26px;align-items:start;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s cubic-bezier(.3,1.4,.5,1)}
+.shot{margin:0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px 26px;align-items:start;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s cubic-bezier(.3,1.4,.5,1)}
 .shot.on{opacity:1;transform:none}
 .sbm{grid-column:1;display:flex;justify-content:space-between;font:700 10.5px "Paper Mono",monospace;text-transform:uppercase;letter-spacing:.08em;margin:0 2px;color:var(--muted)}
 .sbm span:first-child{color:var(--ink)}
@@ -370,10 +370,11 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 .sayw.s2{text-align:right}
 .spk{display:block;font:700 2.6cqw/1.2 "Paper Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#1b1a18;margin-bottom:.4cqw}
 .spk:empty{display:none}
-.say{margin:0;font:700 5.4cqw/1.1 "Andre JT",cursive;color:#1b1a18}
-.fx{position:absolute;z-index:3;margin:0;font:700 9cqw/1 "Andre JT",cursive;color:var(--a);-webkit-text-stroke:.5cqw #1b1a18;paint-order:stroke fill;transform:rotate(-7deg);letter-spacing:.02em}
+.say{margin:0;font:700 4.7cqw/1.12 "Andre JT",cursive;color:#1b1a18}
+.fx{position:absolute;z-index:3;margin:0;font:700 8cqw/1 "Andre JT",cursive;white-space:nowrap;color:var(--a);-webkit-text-stroke:.5cqw #1b1a18;paint-order:stroke fill;transform:rotate(-7deg);letter-spacing:.02em}
 .fx:empty{display:none}
 .frame .btnt{font:700 11px "Paper Mono",monospace;fill:var(--on-a,#fff);text-anchor:middle}
+.frame .btnt.big{font-size:25px;dominant-baseline:middle}
 .fin{display:flex;align-items:center;justify-content:center;gap:10px;margin:38px 0 0;font:700 30px "Andre JT",cursive}
 .fin svg{width:34px;height:auto}
 .say strong{color:var(--a-ink)}
@@ -396,7 +397,7 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 </svg></div>
  <div class="boards">
   <figure class="shot"><div class="sbm"><span data-c="comic.shots.0.shot" data-plain>Shot 1</span><span data-c="comic.shots.0.angle" data-plain data-opt>Wide</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Medium shot: the cat lies on his board reading a book as a shark fin circles">
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Wide shot: the cat dozes on his surfboard with a book as a shark fin circles"><g transform="translate(0 14)">
 <g filter="url(#sk)"><path d="M18 140A142 24 0 0 1 302 140" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-dasharray="7 7"/><path d="M0 140 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 154 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/><path d="M0 168 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.45"/>
 <ellipse cx="150" cy="138" rx="98" ry="9" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
 <image href="img/cat-loaf.webp" x="84" y="64" width="136" height="73.7"/>
@@ -406,27 +407,23 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <path d="M18 140A142 24 0 0 0 302 140" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-dasharray="7 7"/>
 <path d="M40 150l-6 9 11 1" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M268 150Q276 118 296 110Q290 132 302 150Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 154q10-5 20 0t20 0" fill="none" stroke="#1b1a18" stroke-width="1.8"/></g>
-</svg><div class="sayw" style="left:4%;top:5%;width:62%"><span class="spk" data-c="comic.shots.0.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.0.line" data-opt><strong>SHHHH</strong>, I’m reading…</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.0.line2" data-opt></p></div><p class="fx" data-c="comic.shots.0.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.0.action">Our hero is half asleep on a surfboard. Uh-oh. A shark circles. Not great… whiter’s block again.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.1.shot" data-plain>Shot 2</span><span data-c="comic.shots.1.angle" data-plain data-opt>Insert</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Insert shot: the cat naps on top of a stack of screenwriting books">
-<g filter="url(#sk)"><path d="M0 167H320" stroke="#1b1a18" stroke-width="2.4"/><path d="M20 173h8M60 176h6M240 174h10M282 177h6" stroke="#1b1a18" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
-
-<g transform="translate(-74 0)"><rect x="96" y="152.0" width="128" height="15" rx="2" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="162.5" class="bkt" fill="#fff">STORY</text><rect x="104" y="137.0" width="112" height="15" rx="2" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="147.5" class="bkt" fill="#1b1a18">ACT ONE</text><rect x="88" y="122.0" width="110" height="15" rx="2" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="143.0" y="132.5" class="bkt" fill="#fff">THE HERO</text><rect x="110" y="107.0" width="96" height="15" rx="2" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="158.0" y="117.5" class="bkt" fill="#1b1a18">SCENES</text><rect x="100" y="92.0" width="104" height="15" rx="2" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="152.0" y="102.5" class="bkt" fill="#1b1a18">BEATS</text></g>
-
-</g><image href="img/cat-loaf.webp" x="26" y="36" width="108" height="58.5"/></svg><div class="sayw" style="left:52%;top:5%;width:45%"><span class="spk" data-c="comic.shots.1.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.1.line" data-opt>Every book on screenwriting–</p></div><div class="sayw s2" style="right:5%;bottom:8%;width:40%"><p class="say" data-c="comic.shots.1.line2" data-opt>Why screenwriting?</p></div><p class="fx" data-c="comic.shots.1.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.1.action">His beach reads, stacked high.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.2.shot" data-plain>Shot 3</span><span data-c="comic.shots.2.angle" data-plain data-opt>Dream</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Dream sequence: the cat in big critic glasses on a movie-review show">
-<g filter="url(#sk)"><path d="M300 14L22 18L48 92Z" fill="var(--a-soft)" opacity=".7"/><rect x="286" y="4" width="30" height="22" rx="4" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="15" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<image href="img/cat-peek.webp" x="30" y="56.5" width="260" height="123.5"/>
-<g filter="url(#sk)" fill="rgba(255,255,255,.12)" stroke="var(--a)" stroke-width="4.5" stroke-linejoin="round">
-<rect x="104" y="100" width="51" height="46" rx="14"/><rect x="161" y="100" width="51" height="46" rx="14"/>
-<path d="M155 116q3-4 6 0" fill="none"/><path d="M104 112l-30-8M212 112l30-8" fill="none"/></g>
-<g filter="url(#sk)"><path d="M302 40q10 2 10 14q8 6 2 16M8 160q-6-10 4-18q-4-10 6-16" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-linecap="round"/></g></svg><div class="sayw" style="left:5%;top:9%;width:70%"><span class="spk" data-c="comic.shots.2.speaker" data-plain data-opt>Ebert (V.O.)</span><p class="say" data-c="comic.shots.2.line" data-opt>Movies are <strong>empathy machines.</strong></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.2.line2" data-opt></p></div><p class="fx" data-c="comic.shots.2.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.2.action">He dozes off and dreams he’s on Siskel & Ebert.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.3.shot" data-plain>Shot 4</span><span data-c="comic.shots.3.angle" data-plain data-opt>Smash in</span></div>
+</g></svg><div class="sayw" style="left:4%;top:5%;width:86%"><span class="spk" data-c="comic.shots.0.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.0.line" data-opt><strong>SHHHH</strong>, I’m reading…<br>Every book on screenwriting–<br>Why screenwriting?</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.0.line2" data-opt></p></div><p class="fx" data-c="comic.shots.0.fx" data-plain data-opt style="right:2%;top:40%;font-size:6.6cqw">DUN NUH</p></div>
+   <figcaption><p class="act" data-c="comic.shots.0.action">Our hero is half asleep on a surfboard. A shark circles. Not great… whiter’s block again.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.1.shot" data-plain>Shot 2</span><span data-c="comic.shots.1.angle" data-plain data-opt>Dream</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Dream sequence: on a TV movie-review balcony, a critic's hand gives a thumbs up beside the cat in big glasses">
+<g filter="url(#sk)"><path d="M300 10L180 40L250 92Z" fill="var(--a-soft)" opacity=".55"/>
+<path d="M44 150V120Q44 108 56 108H82Q92 108 92 118V150Z" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 110Q46 92 50 80Q54 72 60 76Q64 80 62 92L64 108" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66 118H90M66 128H92M66 138H90" stroke="#1b1a18" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M34 150H102V180H34Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 150v30M96 150v30" stroke="#fff" stroke-width="1.4" opacity=".5"/>
+<path d="M0 156H320" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 156q10 10 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0V180H0Z" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M306 150q8-8 2-16" fill="none" stroke="var(--a)" stroke-width="2.4" stroke-linecap="round"/></g>
+<image href="img/cat-peek.webp" x="150" y="76" width="170" height="80.8"/>
+<g filter="url(#sk)" fill="rgba(255,255,255,.12)" stroke="var(--a)" stroke-width="3.6" stroke-linejoin="round">
+<rect x="197.4" y="106.1" width="34" height="28" rx="9"/><rect x="235.0" y="106.1" width="34" height="28" rx="9"/>
+<path d="M231.4 116.1q1.8-4 3.6 0" fill="none"/><path d="M197.4 114.1l-14-5M269.0 114.1l14-5" fill="none"/></g></svg><div class="sayw" style="left:4%;top:5%;width:44%"><span class="spk" data-c="comic.shots.1.speaker" data-plain data-opt>Ebert</span><p class="say" data-c="comic.shots.1.line" data-opt>Movies are <strong>empathy machines.</strong></p></div><div class="sayw s2" style="right:4%;top:5%;width:46%"><p class="say" data-c="comic.shots.1.line2" data-opt><strong>AHHHH.</strong> On websites, empathy drives–</p></div><p class="fx" data-c="comic.shots.1.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.1.action">He dreams he’s on Siskel &amp; Ebert…</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.2.shot" data-plain>Shot 3</span><span data-c="comic.shots.2.angle" data-plain data-opt>Smash in</span></div>
    <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Smash in: a film slate with shark teeth is about to snap shut on the cat">
 <g filter="url(#sk)"><g transform="translate(26 44) scale(.78)"><rect x="92" y="80" width="150" height="80" rx="4" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M100 104h134M100 128h134M168 104v48" stroke="#fff" stroke-width="1.4" opacity=".6"/>
@@ -437,9 +434,9 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <circle cx="24" cy="7" r="3.2" fill="#fff"/><path d="M96 0Q104 -26 124 -30Q118 -12 126 0Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
 
 <path d="M218 96l12-8M222 112h14M218 128l12 8" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g>
-<image href="img/cat-arch.webp" x="236" y="86" width="78" height="68.2"/><g filter="url(#sk)"><path d="M228 156H316" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g></svg><div class="sayw" style="left:4%;top:4%;width:44%"><span class="spk" data-c="comic.shots.3.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.3.line" data-opt><strong>AHHHH.</strong> On websites, empathy drives–</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.3.line2" data-opt></p></div><p class="fx" data-c="comic.shots.3.fx" data-plain data-opt style="right:4%;top:6%">ACTION!</p></div>
-   <figcaption><p class="act" data-c="comic.shots.3.action">A film slate with teeth is about to snap shut on him.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.4.shot" data-plain>Shot 5</span><span data-c="comic.shots.4.angle" data-plain data-opt>Med</span></div>
+<image href="img/cat-arch.webp" x="236" y="86" width="78" height="68.2"/><g filter="url(#sk)"><path d="M228 156H316" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g></svg><div class="sayw" style="left:4%;top:4%;width:44%"><span class="spk" data-c="comic.shots.2.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.2.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.2.line2" data-opt></p></div><p class="fx" data-c="comic.shots.2.fx" data-plain data-opt style="right:4%;top:6%">ACTION!</p></div>
+   <figcaption><p class="act" data-c="comic.shots.2.action">A film slate with teeth is about to snap shut on him.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.3.shot" data-plain>Shot 4</span><span data-c="comic.shots.3.angle" data-plain data-opt>Med</span></div>
    <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Medium shot: the cat, wide awake on his board, shops online on a laptop with an eared mouse while the shark fin closes in">
 <g filter="url(#sk)"><path d="M0 156 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 168 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/>
 <ellipse cx="190" cy="150" rx="118" ry="9" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -450,22 +447,18 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <circle cx="190" cy="118" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="206" cy="118" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="118" r="2" fill="var(--a-soft)"/><circle cx="206" cy="118" r="2" fill="var(--a-soft)"/>
 <path d="M188 136Q176 140 172 138" fill="none" stroke="#1b1a18" stroke-width="2"/>
 <path d="M196 100l-4-8M206 98l2-9M214 104l7-5" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/></g>
-<image href="img/cat-wave.webp" x="206" y="22" width="92.5" height="125"/></svg><div class="sayw" style="left:4%;top:4%;width:62%"><span class="spk" data-c="comic.shots.4.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.4.line" data-opt>Characters are personas. Scenes are pages. Conversion is–</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.4.line2" data-opt></p></div><p class="fx" data-c="comic.shots.4.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.4.action">He wakes up. The shark is still there. And closing in. Frantically, he shops online with his mouse (the one with little ears).</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.5.shot" data-plain>Shot 6</span><span data-c="comic.shots.5.angle" data-plain data-opt>CU</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Close-up: a website button that says Buy jet ski, with the cursor clicking it">
-<g filter="url(#sk)"><rect x="14" y="12" width="292" height="156" rx="8" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 32H306" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="28" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/><circle cx="40" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/><circle cx="52" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/>
-<rect x="30" y="52" width="124" height="96" rx="4" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="1.8"/>
-<path d="M30 124q16-6 31 0t31 0t31 0t31 0" fill="none" stroke="#1b1a18" stroke-width="1.6"/>
-<path d="M170 54h80" stroke="#1b1a18" stroke-width="3" stroke-linecap="round"/><path d="M170 64h96" stroke="#1b1a18" stroke-width="1.6" opacity=".5"/>
-<rect x="170" y="108" width="116" height="30" rx="15" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M290 140l8 8M292 130l10 0M282 148l0 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/></g>
-<use href="#jetski" x="38" y="72" width="108" height="44"/>
-<text x="228" y="128" class="btnt">Buy jet ski &#8594;</text>
-<path d="M276 126l0 22 6-6 5 11 4-2-5-10h9z" fill="#fff" stroke="#1b1a18" stroke-width="2" stroke-linejoin="round"/></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.5.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.5.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.5.line2" data-opt></p></div><p class="fx" data-c="comic.shots.5.fx" data-plain data-opt style="left:57%;top:38%">CLICK</p></div>
-   <figcaption><p class="act" data-c="comic.shots.5.action">Close up on the website button.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.6.shot" data-plain>Shot 7</span><span data-c="comic.shots.6.angle" data-plain data-opt>Hard cut</span></div>
+<image href="img/cat-wave.webp" x="206" y="22" width="92.5" height="125"/></svg><div class="sayw" style="left:4%;top:4%;width:62%"><span class="spk" data-c="comic.shots.3.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.3.line" data-opt>Characters are personas. Scenes are pages. Conversion is–</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.3.line2" data-opt></p></div><p class="fx" data-c="comic.shots.3.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.3.action">He wakes. The shark closes in! Frantically, he uses his mouse to shop online.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.4.shot" data-plain>Shot 5</span><span data-c="comic.shots.4.angle" data-plain data-opt>Closer up</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Extreme close-up: the Buy jet ski button as the cursor clicks it">
+<g filter="url(#sk)"><path d="M0 22H320M0 160H320" stroke="#1b1a18" stroke-width="1.6" opacity=".25"/>
+<rect x="22" y="58" width="276" height="70" rx="35" fill="var(--a)" stroke="#1b1a18" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M30 70Q60 64 120 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M262 142l14 12M276 128l18 2M254 150l0 16" stroke="var(--a)" stroke-width="3.4" stroke-linecap="round"/></g>
+<text x="150" y="102" class="btnt big">Buy jet ski &#8594;</text>
+<path d="M240 106l0 40 11-11 9 20 7-3-9-19h16z" fill="#fff" stroke="#1b1a18" stroke-width="2.6" stroke-linejoin="round"/></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.4.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.4.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.4.line2" data-opt></p></div><p class="fx" data-c="comic.shots.4.fx" data-plain data-opt style="left:6%;top:9%">CLICK</p></div>
+   <figcaption><p class="act" data-c="comic.shots.4.action">Closer up: the website button.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.5.shot" data-plain>Shot 6</span><span data-c="comic.shots.5.angle" data-plain data-opt>Hard cut</span></div>
    <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Hard cut: the cat rides a jet ski to freedom, leaving the shark behind">
 <g filter="url(#sk)"><circle cx="290" cy="34" r="16" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 150 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 162 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/><path d="M0 174 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.45"/>
 <path d="M24 150Q30 132 44 128Q40 140 48 150Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2" stroke-linejoin="round"/>
@@ -474,10 +467,10 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <path d="M260 96l18-4M262 110l22 0M258 124l18 4" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g>
 <use href="#jetski" x="98" y="94" width="160" height="64"/>
 <image href="img/cat-stretch.webp" x="0" y="0" width="92" height="52.9" transform="translate(212 70) scale(-1 1)"/>
-<text x="118" y="168" class="cue" style="font-size:14px">&#9835;</text></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.6.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.6.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.6.line2" data-opt></p></div><p class="fx" data-c="comic.shots.6.fx" data-plain data-opt style="left:5%;top:7%">WOOOHOOOO</p></div>
-   <figcaption><p class="act" data-c="comic.shots.6.action">Our hero rides to freedom! MUSIC CUE: Blur, “Song 2.”</p></figcaption></figure>
+<text x="118" y="168" class="cue" style="font-size:14px">&#9835;</text></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.5.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.5.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.5.line2" data-opt></p></div><p class="fx" data-c="comic.shots.5.fx" data-plain data-opt style="left:5%;top:7%">WOOOHOOOO</p></div>
+   <figcaption><p class="act" data-c="comic.shots.5.action">Our hero rides to freedom! MUSIC: Blur, “Song 2.”</p></figcaption></figure>
  </div>
- <p class="fin"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22Q12 4 30 2Q24 12 34 22Z" fill="#3a3835" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/></svg><span data-c="comic.fin" data-plain>Fin.</span></p>
+ <p class="fin"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22Q12 4 30 2Q24 12 34 22Z" fill="#3a3835" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/></svg><span data-c="comic.fin" data-plain>The end.</span></p>
  <p class="trans" data-g="cut">Smash cut to:</p>
 </section>
 
@@ -498,7 +491,16 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 .gbtn[data-role=minor]{transform:scale(.8)}
 .gbtn .gtag{position:absolute;left:0;right:0;top:calc(100% + 4px);font:700 10px "Paper Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
 .gbtn[data-role=minor] .gtag{top:calc(100% + 10px)}
-.ghint{margin:-6px 0 22px;font-size:12.5px;color:var(--muted)}
+.ghint{margin:-4px 0 12px;font-size:12.5px;color:var(--muted)}
+.gslots{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.gslot,.gswap{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;background:var(--paper,#fff);color:var(--ink);padding:6px 14px 6px 10px;font:700 11px "Paper Mono",monospace;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.gslot i{width:10px;height:10px;border-radius:50%;border:2px solid currentColor}
+.gslot i.big{width:14px;height:14px}
+.gslot b{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted)}
+.gslot[aria-pressed=true]{background:var(--ink);color:var(--paper,#fff)}
+.gslot[aria-pressed=true] b{color:inherit;opacity:.8}
+.gswap{padding:6px 12px}
+.gswap[hidden]{display:none}
 .browser{border:2.5px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--a);transition:box-shadow .5s}
 .chrome{display:flex;align-items:center;gap:6px;padding:8px 12px;border-bottom:2.5px solid var(--ink);background:#f3efe6;font-size:12px}
 .chrome i{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
@@ -518,6 +520,12 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
  <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 104h180" fill="none"/><path d="M14 104v12q12 8 22 0q12 8 22 0q12 8 22 0q12 8 22 0q12 8 22 0q12 8 22 0q12 8 22 0q12 8 22 0v-12" fill="var(--a)"/><path d="M40 120v26M170 120v26" fill="none"/>
  <rect x="148" y="76" width="10" height="28" rx="2" fill="#fff"/><path d="M153 76v-6" fill="none" stroke-width="2"/><path d="M153 70c-6-6-2-14 0-18c2 4 6 12 0 18z" fill="var(--a)" stroke-width="2"/></g>
 </svg><img src="img/cat-loaf.webp" width="640" height="347" alt="" style="left:30px;top:59px;width:104px"></div>
+ <p class="ghint" data-c="genres.hint">Pick a major feeling, then an optional minor. Tap the minor again to clear it.</p>
+ <div class="gslots" role="group" aria-label="Which feeling are you picking?">
+  <button class="gslot" data-slot="major" aria-pressed="true"><i class="big"></i><span>Major</span><b data-slotname="major">Action</b></button>
+  <button class="gslot" data-slot="minor" aria-pressed="false"><i></i><span>Minor</span><b data-slotname="minor">none</b></button>
+  <button class="gswap" type="button" aria-label="Swap major and minor" hidden>&#8644; Swap</button>
+ </div>
  <div class="genres" role="group" aria-label="Choose a genre">
   <button class="gbtn" data-set-genre="action" style="--c:#e0412f"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C76 3 97 22 96 50S75 97 49 96 3 77 4 49 25 5 52 5"/></svg><span class="gname">Action</span><small class="gfeel">excitement</small><span class="gtag"></span></button>
   <button class="gbtn" data-set-genre="drama" style="--c:#2d5bd0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M48 5C75 3 96 24 95 51S74 96 48 95 4 75 5 48 24 4 54 6"/></svg><span class="gname">Drama</span><small class="gfeel">growth</small><span class="gtag"></span></button>
@@ -525,7 +533,6 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
   <button class="gbtn" data-set-genre="comedy" style="--c:#f7c21b;--t:#1b1a18"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M49 4C76 4 96 23 96 49S77 96 51 96 5 78 4 51 22 5 53 4"/></svg><span class="gname">Comedy</span><small class="gfeel">joy</small><span class="gtag"></span></button>
   <button class="gbtn" data-set-genre="horror" style="--c:#7a3fc0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5C75 4 96 24 95 50S75 96 50 95 5 76 5 50 24 5 50 5"/></svg><span class="gname">Horror</span><small class="gfeel">fear</small><span class="gtag"></span></button>
  </div>
- <p class="ghint" data-c="genres.hint">Tap one for the main feeling. Tap a second to blend in a little of another.</p>
  <div class="browser" aria-live="polite">
   <div class="chrome"><i></i><i></i><i></i><span>whiskerandco.vet</span></div>
   <div class="site"><small data-g="feel">Feeling: excitement</small><h3 id="sampleH">Every second counts. Our team is already moving.</h3><span class="btn" data-g="btn">Get help now</span></div>
@@ -622,7 +629,7 @@ window.SF_COPY=(async()=>{try{const ctl=new AbortController(),t=setTimeout(()=>c
 const COPY=await window.SF_COPY;
 const cget=p=>COPY&&p.split('.').reduce((a,k)=>a==null?a:a[k],COPY);
 const cesc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const cmd=v=>cesc(v).replace(/==(.+?)==/g,'<mark class="hl">$1</mark>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+const cmd=v=>cesc(v).replace(/==(.+?)==/g,'<mark class="hl">$1</mark>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/\n/g,'<br>');
 if(COPY){
  document.querySelectorAll('[data-c]').forEach(el=>{const v=cget(el.dataset.c);if(typeof v==='string'&&!v.trim()&&el.hasAttribute('data-opt')){el.textContent='';return}if(typeof v!=='string'||!v.trim())return;
   if(el.hasAttribute('data-tod'))el.textContent=v.replace(/\s*-\s*(day|night)\s*$/i,'')+' - day';
@@ -753,10 +760,13 @@ lay();
 /* genre */
 const sampleH=$('sampleH');
 let minor='';try{minor=localStorage.getItem('sf-minor')||''}catch(e){}
-let fresh=!minor;
+let slot='major';
 const gcol=g=>{const b=document.querySelector('.gbtn[data-set-genre="'+g+'"]');return b?b.style.getPropertyValue('--c'):''};
 function paintBlend(){
  const major=root.dataset.genre;if(minor===major||!G[minor])minor='';
+ document.querySelectorAll('.gslot').forEach(b=>b.setAttribute('aria-pressed',b.dataset.slot===slot));
+ const cap=x=>x.charAt(0).toUpperCase()+x.slice(1);document.querySelector('[data-slotname=major]').textContent=cap(major);document.querySelector('[data-slotname=minor]').textContent=minor?cap(minor):'none';
+ document.querySelector('.gswap').hidden=!minor;
  document.querySelectorAll('.gbtn').forEach(b=>{const g=b.dataset.setGenre,r=g===major?'major':g===minor?'minor':'';b.dataset.role=r;b.setAttribute('aria-pressed',!!r);b.querySelector('.gtag').textContent=r});
  const d=G[major],m=minor&&G[minor];
  document.querySelectorAll('[data-g=feel]').forEach(el=>el.textContent='Feeling: '+d.feel+(m?' + a little '+m.feel:''));
@@ -776,11 +786,18 @@ function setGenre(g,user){
 }
 document.addEventListener('click',e=>{
  const gb=e.target.closest('.gbtn');if(gb){const g=gb.dataset.setGenre,major=root.dataset.genre;
-  if(g===major){if(minor){const m=minor;minor='';fresh=false;setGenre(m,true)}}
-  else if(g===minor){minor='';paintBlend()}
-  else if(fresh){fresh=false;setGenre(g,true)}
-  else{minor=g;paintBlend()}
+  if(slot==='major'){
+   if(g===major)return;
+   if(g===minor)minor=major;
+   setGenre(g,true);slot='minor';paintBlend()}
+  else{
+   if(g===minor)minor='';
+   else if(g===major){if(!minor)return;minor=major;setGenre(g,true)}
+   else minor=g;
+   paintBlend()}
   return}
+ const sl=e.target.closest('.gslot');if(sl){slot=sl.dataset.slot;paintBlend();return}
+ if(e.target.closest('.gswap')){if(minor){const m=minor;minor=root.dataset.genre;setGenre(m,true)}return}
  const b=e.target.closest('[data-set-genre]');if(b){setGenre(b.dataset.setGenre,true);return}
  const s=e.target.closest('[data-soon]');if(s){e.preventDefault();const t=$('toast');t.textContent='Pack #1 is still in the edit bay. Check back soon.';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2800)}
 });
@@ -843,7 +860,10 @@ const draw=o=>{const cov=o.on==='cover',el=document.createElement('div');el.clas
  (cov?face:layer).appendChild(el);return el};
 placed.forEach(draw);
 $('stks').addEventListener('click',e=>{const b=e.target.closest('.sbtn');if(!b)return;
- const cov=onCover(),r=layer.getBoundingClientRect(),py=(innerHeight*(.2+Math.random()*.6)-r.top)/r.height*100,o={k:b.dataset.k,on:cov?'cover':'page',x:+((cov?10:12)+Math.random()*(cov?62:76)).toFixed(1),y:+(cov?14+Math.random()*72:py).toFixed(2),r:+(Math.random()*30-15).toFixed(0)};placed.push(o);save();draw(o)});
+ const cov=onCover(),L=cov?face:layer,r=L.getBoundingClientRect();
+ /* drop it in the visible band between the top bar and the sticker panel */
+ const top=Math.max(r.top,76),bot=Math.min(r.bottom,stk.getBoundingClientRect().top-24,innerHeight-90),vy=bot-top>60?top+20+Math.random()*(bot-top-60):top+20;
+ const o={k:b.dataset.k,on:cov?'cover':'page',x:+((cov?10:12)+Math.random()*(cov?62:76)).toFixed(1),y:+((vy-r.top)/r.height*100).toFixed(2),r:+(Math.random()*30-15).toFixed(0)};placed.push(o);save();draw(o)});
 
 /* marker: page strokes and cover strokes, stored relative to their layer's width */
 {const L={page:$('ink'),cover:$('inkC')};let pen='#1b1a18',strokes=[];

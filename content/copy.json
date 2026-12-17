@@ -13,7 +13,7 @@
         "shot": "Shot 1",
         "angle": "Wide",
         "speaker": "",
-        "line": "**SHHHH**, I’m reading…\nEvery book on screenwriting–\nWhy screenwriting?",
+        "line": "I read **EVERY** book on screenwriting. Why screenwriting, you ask…",
         "line2": "",
         "fx": "DUN NUH",
         "action": "Our hero is half asleep on a surfboard. A shark circles. Not great… whiter’s block again."
@@ -29,12 +29,12 @@
       },
       {
         "shot": "Shot 3",
-        "angle": "Smash in",
+        "angle": "Dream · smash in",
         "speaker": "",
         "line": "",
         "line2": "",
         "fx": "ACTION!",
-        "action": "A film slate with teeth is about to snap shut on him."
+        "action": "Still dreaming: a film slate with teeth is about to snap shut on him."
       },
       {
         "shot": "Shot 4",

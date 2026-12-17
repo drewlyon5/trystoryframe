@@ -686,7 +686,7 @@ HOOOOO</p></div>
 .site{padding:clamp(22px,4vw,36px);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .site small{display:block;font-weight:700;color:var(--a-ink);margin-bottom:8px}
 .site h3{font-size:clamp(24px,3.6vw,32px);line-height:1.1;margin:0 0 18px;letter-spacing:-.01em;min-height:2.2em}
-.site .btn{display:inline-block;background:var(--a);color:var(--on-a);border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:700;transition:background .5s}
+.site .btn{display:inline-block;background:transparent;color:var(--a-ink);border:2.5px solid var(--a);border-radius:999px;padding:8px 18px;font-weight:700;transition:border-color .5s,color .5s}
 @media(max-width:600px){.genres{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}}
 </style>
 <section class="scene has-set" id="genre" aria-label="Scene 2">
@@ -716,6 +716,7 @@ HOOOOO</p></div>
   <div class="site"><small data-g="feel">Feeling: excitement</small><h3 id="sampleH">Every second counts. Our team is already moving.</h3><span class="btn" data-g="btn">Get help now</span></div>
  </div>
  <p class="note" data-c="genres.note">Same made-up vet clinic, five different movies.</p>
+ <div class="storybar"><p class="dl"><button class="cta" data-story type="button" data-c="prompts.story_button" data-plain>Enter Story mode →</button></p></div>
  <p class="trans" data-g="cut">Smash cut to:</p>
 </section>
 
@@ -746,7 +747,7 @@ HOOOOO</p></div>
 </svg><img src="img/cat-climb.webp" width="387" height="736" alt="" style="left:34px;top:62px;width:46px"></div>
  <div class="deck" id="deck"></div>
  <div class="deckbar"><button class="arrow" id="cPrev" aria-label="Previous card">&larr;</button><span class="cnt" id="cnt">1 / 12</span><button class="arrow" id="cNext" aria-label="Next card">&rarr;</button></div>
- <div class="storybar"><p class="dl"><button class="cta" id="storyGo" type="button" data-c="prompts.story_button" data-plain>Enter Story mode →</button></p><a class="soon" href="#" data-soon data-c="prompts.download_button">Download pack #1</a></div>
+ <div class="storybar"><p class="dl"><button class="cta" id="storyGo" data-story type="button" data-c="prompts.story_button" data-plain>Enter Story mode →</button></p></div>
  <p class="trans" data-g="cut">Smash cut to:</p>
 </section>
 
@@ -949,7 +950,7 @@ function paintBlend(){
  document.querySelectorAll('.gbtn').forEach(b=>{const g=b.dataset.setGenre,r=g===major?'major':g===minor?'minor':'';b.dataset.role=r;b.setAttribute('aria-pressed',!!r);b.querySelector('.gtag').textContent=r});
  const d=G[major],m=minor&&G[minor];
  document.querySelectorAll('[data-g=feel]').forEach(el=>el.textContent='Feeling: '+d.feel+(m?' + a little '+m.feel:''));
- document.querySelectorAll('[data-g=btn]').forEach(el=>{el.textContent=m?m.btn:d.btn;el.style.background=m?gcol(minor):'';el.style.color=m&&minor==='comedy'?'#1b1a18':''});
+ document.querySelectorAll('[data-g=btn]').forEach(el=>{el.textContent=m?m.btn:d.btn;el.style.borderColor=m?gcol(minor):'';el.style.color=m?(minor==='comedy'?'#1b1a18':gcol(minor)):''});
  try{localStorage.setItem('sf-minor',minor)}catch(e){}
 }
 function setGenre(g,user){
@@ -1220,7 +1221,7 @@ box.addEventListener('click',e=>{
   else if(k==='md'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md()],{type:'text/markdown'}));a.download=((S.title||'my').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'my')+'-storyframe.md';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('on')&&!e.target.closest('input,textarea'))close()});
-document.addEventListener('click',e=>{if(e.target.closest('#storyGo')){e.preventDefault();open()}});
+document.addEventListener('click',e=>{if(e.target.closest('[data-story]')){e.preventDefault();open()}});
 // stay in step with the site's tone switch
 new MutationObserver(()=>{if(box.classList.contains('on'))S.step===0||S.step===4?render():refreshChrome()}).observe(root,{attributes:true,attributeFilter:['data-genre']});
 })();

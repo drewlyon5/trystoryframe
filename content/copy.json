@@ -11,44 +11,73 @@
     "shots": [
       {
         "shot": "Shot 1",
-        "angle": "Med",
-        "line": "**SHHHH.** I'm reading.",
+        "angle": "Wide",
+        "speaker": "",
+        "line": "**SHHHH**, I’m reading…",
         "line2": "",
-        "action": "Our hero floats on his board, nose in a book. A shark fin circles closer."
+        "fx": "",
+        "action": "Our hero is half asleep on a surfboard. Uh-oh. A shark circles. Not great… whiter’s block again."
       },
       {
         "shot": "Shot 2",
         "angle": "Insert",
-        "line": "I read **EVERY** book on screenwriting...",
-        "line2": "Why?!",
-        "action": "He flops on top of the stack and stretches out like it's a beach towel."
+        "speaker": "",
+        "line": "Every book on screenwriting–",
+        "line2": "Why screenwriting?",
+        "fx": "",
+        "action": "His beach reads, stacked high."
       },
       {
         "shot": "Shot 3",
-        "angle": "CU",
-        "line": "Because Ebert said movies are “**EMPATHY MACHINES**”",
+        "angle": "Dream",
+        "speaker": "Ebert (V.O.)",
+        "line": "Movies are **empathy machines.**",
         "line2": "",
-        "action": "He slides on big critic glasses. A projector beam lights him up."
+        "fx": "",
+        "action": "He dozes off and dreams he’s on Siskel & Ebert."
       },
       {
         "shot": "Shot 4",
         "angle": "Smash in",
-        "line": "And on websites, empathy is **ACTION**.",
+        "speaker": "",
+        "line": "**AHHHH.** On websites, empathy drives–",
         "line2": "",
-        "action": "SMASH IN: a slate snaps shut like shark jaws."
+        "fx": "ACTION!",
+        "action": "A film slate with teeth is about to snap shut on him."
       },
       {
         "shot": "Shot 5",
+        "angle": "Med",
+        "speaker": "",
+        "line": "Characters are personas. Scenes are pages. Conversion is–",
+        "line2": "",
+        "fx": "",
+        "action": "He wakes up. The shark is still there. And closing in. Frantically, he shops online with his mouse (the one with little ears)."
+      },
+      {
+        "shot": "Shot 6",
         "angle": "CU",
-        "line": "Characters are personas. Pages, scenes.",
-        "line2": "It all **CLICKS.**",
-        "action": "His paw slams the mouse. On screen: THE END."
+        "speaker": "",
+        "line": "",
+        "line2": "",
+        "fx": "CLICK",
+        "action": "Close up on the website button."
+      },
+      {
+        "shot": "Shot 7",
+        "angle": "Hard cut",
+        "speaker": "",
+        "line": "",
+        "line2": "",
+        "fx": "WOOOHOOOO",
+        "action": "Our hero rides to freedom! MUSIC CUE: Blur, “Song 2.”"
       }
-    ]
+    ],
+    "fin": "Fin."
   },
   "genres": {
     "scene": "Int. restaurant",
-    "headline": "How do you want visitors to feel?",
+    "headline": "Picture your audience… what should they feel?",
     "note": "Same made-up vet clinic, five different movies.",
     "samples": {
       "action": {
@@ -71,7 +100,8 @@
         "headline": "That limp isn’t going to fix itself.",
         "button": "Book a checkup"
       }
-    }
+    },
+    "hint": "Tap one for the main feeling. Tap a second to blend in a little of another."
   },
   "prompts": {
     "scene": "Int. attic",

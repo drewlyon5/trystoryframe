@@ -33,7 +33,7 @@ content:
             label: Headline
             type: string
           - name: shots
-            label: Storyboard shots (five, in order)
+            label: Storyboard shots (in order)
             type: object
             list: true
             description: 'The drawings stay the same; only the words change.'
@@ -44,17 +44,29 @@ content:
               - name: angle
                 label: Camera angle
                 type: string
+              - name: speaker
+                label: Speaker (optional)
+                type: string
+                description: 'Shown small above the dialogue. Leave empty when the cat is talking.'
               - name: line
                 label: Dialogue (top of the board)
                 type: string
-                description: 'Top of the board. Keep it short. **Bold** turns a word the tone color.'
+                description: 'Keep it short. **Bold** turns a word the tone color.'
               - name: line2
                 label: Second dialogue (bottom right of the board)
                 type: string
-                description: 'Optional. Leave empty for none.'
+                description: 'Optional.'
+              - name: fx
+                label: Sound effect (big handwritten text on the board)
+                type: string
+                description: 'Optional. For example ACTION! or CLICK.'
               - name: action
                 label: Stage direction (beside the board)
                 type: text
+                description: 'Describe the action, not the dialogue.'
+          - name: fin
+            label: Closing line
+            type: string
       - name: genres
         label: 3. Pick a feeling (restaurant)
         type: object
@@ -64,6 +76,9 @@ content:
             type: string
           - name: headline
             label: Headline
+            type: string
+          - name: hint
+            label: Helper line under the circles
             type: string
           - name: note
             label: Note under the sample site

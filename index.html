@@ -243,7 +243,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px;bor
   </span><svg class="inkl" id="inkC" aria-hidden="true" preserveAspectRatio="xMinYMin meet"></svg></span><span class="inside"></span></span>
  <span class="flap" id="flap"><span class="fc"><span class="velcro"></span><span class="spine">Storyframe<span class="bang">!</span></span><span class="tab"><b>Open</b> &rarr;</span></span><span class="bk"></span></span>
  <span class="rip" aria-hidden="true">RRRIP!</span></span>
- <span class="hint">Click the flap to open</span>
+ <span class="hint">Click flap to open</span>
 </div>
 <div id="stkLayer" aria-hidden="true"></div>
 <div class="edbar" id="edbar" hidden><b>Edit mode</b><span>Click any text to rewrite it. Saved in this browser.</span><button id="edCopy">Copy changes</button><button id="edReset">Reset</button><button id="edDone">Done</button></div>
@@ -251,6 +251,10 @@ a{color:inherit}:focus-visible{outline:3px solid var(--a);outline-offset:3px;bor
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
  <filter id="sk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+ <symbol id="jetski" viewBox="0 0 140 56"><g stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 40Q4 30 16 30L64 28L74 22L94 22L102 30L126 32Q138 34 132 42Q126 50 108 50L22 50Q8 50 6 40Z" fill="var(--a)"/>
+<path d="M10 42Q60 46 132 40" fill="none"/><path d="M32 29Q44 20 62 26" fill="#1b1a18"/>
+<path d="M90 22L96 8M90 8L104 6" fill="none" stroke-width="3"/><circle cx="114" cy="40" r="3" fill="#fff"/></g></symbol>
  <symbol id="fx-action" viewBox="0 0 40 40"><path d="M20 2l4 10 10-6-4 11 9 3-9 4 6 9-11-3-1 9-5-8-7 7 1-10-10-1 8-6-7-7 10 1z" fill="var(--a)" stroke="#1b1a18" stroke-width="2.2" stroke-linejoin="round"/></symbol>
  <symbol id="fx-drama" viewBox="0 0 40 40"><path d="M20 3C17 11 8 19 8 27a12 12 0 0024 0c0-8-9-16-12-24z" fill="var(--a)" stroke="#1b1a18" stroke-width="2.2"/></symbol>
  <symbol id="fx-romance" viewBox="0 0 40 40"><path d="M20 35C6 25 1 16 6 9c4-5 11-4 14 3 3-7 10-8 14-3 5 7 0 16-14 26z" fill="var(--a)" stroke="#1b1a18" stroke-width="2.2" stroke-linejoin="round"/></symbol>
@@ -362,10 +366,18 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 .frame .chalk.big{font:700 17px "Andre JT",cursive;letter-spacing:0;opacity:1}
 .frame .theend{font:700 19px "Andre JT",cursive;text-anchor:middle;fill:#1b1a18}
 .shot figcaption{grid-column:2;grid-row:2;padding:2px 0 0;font-size:14px;line-height:1.55}
-.say{position:absolute;margin:0;font:700 5.4cqw/1.1 "Andre JT",cursive;color:#1b1a18;z-index:2}
-.say.s2{text-align:right}
+.sayw{position:absolute;z-index:2}
+.sayw.s2{text-align:right}
+.spk{display:block;font:700 2.6cqw/1.2 "Paper Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#1b1a18;margin-bottom:.4cqw}
+.spk:empty{display:none}
+.say{margin:0;font:700 5.4cqw/1.1 "Andre JT",cursive;color:#1b1a18}
+.fx{position:absolute;z-index:3;margin:0;font:700 9cqw/1 "Andre JT",cursive;color:var(--a);-webkit-text-stroke:.5cqw #1b1a18;paint-order:stroke fill;transform:rotate(-7deg);letter-spacing:.02em}
+.fx:empty{display:none}
+.frame .btnt{font:700 11px "Paper Mono",monospace;fill:var(--on-a,#fff);text-anchor:middle}
+.fin{display:flex;align-items:center;justify-content:center;gap:10px;margin:38px 0 0;font:700 30px "Andre JT",cursive}
+.fin svg{width:34px;height:auto}
 .say strong{color:var(--a-ink)}
-.say:empty{display:none}
+.say:empty{display:none}.sayw:has(.say:empty):not(:has(.spk:not(:empty))){display:none}
 .shot .act{margin:0}
 .shot .who{margin:16px 0 0;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 .shot .line{margin:2px 0 0}
@@ -383,7 +395,7 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
  <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M74 112L88 40" fill="none"/><path d="M38 52Q86 2 136 46Q124 38 112 44Q100 34 88 42Q76 34 62 42Q50 40 38 52Z" fill="var(--a-soft)"/><path d="M62 42Q74 20 88 12M112 44Q100 20 88 12" fill="none"/></g>
 </svg></div>
  <div class="boards">
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.0.shot" data-plain>Shot 1</span><span data-c="comic.shots.0.angle" data-plain data-opt>Med</span></div>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.0.shot" data-plain>Shot 1</span><span data-c="comic.shots.0.angle" data-plain data-opt>Wide</span></div>
    <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Medium shot: the cat lies on his board reading a book as a shark fin circles">
 <g filter="url(#sk)"><path d="M18 140A142 24 0 0 1 302 140" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-dasharray="7 7"/><path d="M0 140 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 154 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/><path d="M0 168 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.45"/>
 <ellipse cx="150" cy="138" rx="98" ry="9" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
@@ -394,63 +406,99 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 <path d="M18 140A142 24 0 0 0 302 140" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-dasharray="7 7"/>
 <path d="M40 150l-6 9 11 1" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M268 150Q276 118 296 110Q290 132 302 150Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 154q10-5 20 0t20 0" fill="none" stroke="#1b1a18" stroke-width="1.8"/></g>
-</svg><p class="say" data-c="comic.shots.0.line" style="left:4%;top:5%;width:62%"><strong>SHHHH.</strong> I'm reading.</p><p class="say s2" data-c="comic.shots.0.line2" data-opt style="right:4%;bottom:6%;width:40%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.0.action">Our hero floats on his board, nose in a book. A shark fin circles closer.</p></figcaption></figure>
+</svg><div class="sayw" style="left:4%;top:5%;width:62%"><span class="spk" data-c="comic.shots.0.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.0.line" data-opt><strong>SHHHH</strong>, I’m reading…</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.0.line2" data-opt></p></div><p class="fx" data-c="comic.shots.0.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.0.action">Our hero is half asleep on a surfboard. Uh-oh. A shark circles. Not great… whiter’s block again.</p></figcaption></figure>
   <figure class="shot"><div class="sbm"><span data-c="comic.shots.1.shot" data-plain>Shot 2</span><span data-c="comic.shots.1.angle" data-plain data-opt>Insert</span></div>
    <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Insert shot: the cat naps on top of a stack of screenwriting books">
 <g filter="url(#sk)"><path d="M0 167H320" stroke="#1b1a18" stroke-width="2.4"/><path d="M20 173h8M60 176h6M240 174h10M282 177h6" stroke="#1b1a18" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
 
-<g transform="translate(-58 0)"><rect x="96" y="152.0" width="128" height="15" rx="2" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="162.5" class="bkt" fill="#fff">STORY</text><rect x="104" y="137.0" width="112" height="15" rx="2" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="147.5" class="bkt" fill="#1b1a18">ACT ONE</text><rect x="88" y="122.0" width="110" height="15" rx="2" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="143.0" y="132.5" class="bkt" fill="#fff">THE HERO</text><rect x="110" y="107.0" width="96" height="15" rx="2" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="158.0" y="117.5" class="bkt" fill="#1b1a18">SCENES</text><rect x="100" y="92.0" width="104" height="15" rx="2" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="152.0" y="102.5" class="bkt" fill="#1b1a18">BEATS</text></g>
+<g transform="translate(-74 0)"><rect x="96" y="152.0" width="128" height="15" rx="2" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="162.5" class="bkt" fill="#fff">STORY</text><rect x="104" y="137.0" width="112" height="15" rx="2" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="160.0" y="147.5" class="bkt" fill="#1b1a18">ACT ONE</text><rect x="88" y="122.0" width="110" height="15" rx="2" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="143.0" y="132.5" class="bkt" fill="#fff">THE HERO</text><rect x="110" y="107.0" width="96" height="15" rx="2" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="158.0" y="117.5" class="bkt" fill="#1b1a18">SCENES</text><rect x="100" y="92.0" width="104" height="15" rx="2" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="152.0" y="102.5" class="bkt" fill="#1b1a18">BEATS</text></g>
 
-</g><image href="img/cat-loaf.webp" x="42" y="36" width="108" height="58.5"/></svg><p class="say" data-c="comic.shots.1.line" style="left:52%;top:5%;width:45%">I read <strong>EVERY</strong> book on screenwriting...</p><p class="say s2" data-c="comic.shots.1.line2" data-opt style="right:5%;bottom:8%;width:40%">Why?!</p></div>
-   <figcaption><p class="act" data-c="comic.shots.1.action">He flops on top of the stack and stretches out like it's a beach towel.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.2.shot" data-plain>Shot 3</span><span data-c="comic.shots.2.angle" data-plain data-opt>CU</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Close-up: the cat in big film-critic glasses, lit by a movie projector beam">
+</g><image href="img/cat-loaf.webp" x="26" y="36" width="108" height="58.5"/></svg><div class="sayw" style="left:52%;top:5%;width:45%"><span class="spk" data-c="comic.shots.1.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.1.line" data-opt>Every book on screenwriting–</p></div><div class="sayw s2" style="right:5%;bottom:8%;width:40%"><p class="say" data-c="comic.shots.1.line2" data-opt>Why screenwriting?</p></div><p class="fx" data-c="comic.shots.1.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.1.action">His beach reads, stacked high.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.2.shot" data-plain>Shot 3</span><span data-c="comic.shots.2.angle" data-plain data-opt>Dream</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Dream sequence: the cat in big critic glasses on a movie-review show">
 <g filter="url(#sk)"><path d="M300 14L22 18L48 92Z" fill="var(--a-soft)" opacity=".7"/><rect x="286" y="4" width="30" height="22" rx="4" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="15" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <image href="img/cat-peek.webp" x="30" y="56.5" width="260" height="123.5"/>
 <g filter="url(#sk)" fill="rgba(255,255,255,.12)" stroke="var(--a)" stroke-width="4.5" stroke-linejoin="round">
 <rect x="104" y="100" width="51" height="46" rx="14"/><rect x="161" y="100" width="51" height="46" rx="14"/>
 <path d="M155 116q3-4 6 0" fill="none"/><path d="M104 112l-30-8M212 112l30-8" fill="none"/></g>
-</svg><p class="say" data-c="comic.shots.2.line" style="left:4%;top:4%;width:78%">Because Ebert said movies are “<strong>EMPATHY MACHINES</strong>”</p><p class="say s2" data-c="comic.shots.2.line2" data-opt style="right:4%;bottom:6%;width:40%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.2.action">He slides on big critic glasses. A projector beam lights him up.</p></figcaption></figure>
+<g filter="url(#sk)"><path d="M302 40q10 2 10 14q8 6 2 16M8 160q-6-10 4-18q-4-10 6-16" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-linecap="round"/></g></svg><div class="sayw" style="left:5%;top:9%;width:70%"><span class="spk" data-c="comic.shots.2.speaker" data-plain data-opt>Ebert (V.O.)</span><p class="say" data-c="comic.shots.2.line" data-opt>Movies are <strong>empathy machines.</strong></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.2.line2" data-opt></p></div><p class="fx" data-c="comic.shots.2.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.2.action">He dozes off and dreams he’s on Siskel & Ebert.</p></figcaption></figure>
   <figure class="shot"><div class="sbm"><span data-c="comic.shots.3.shot" data-plain>Shot 4</span><span data-c="comic.shots.3.angle" data-plain data-opt>Smash in</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Smash in: a film slate snaps shut like the jaws of a shark">
-<g filter="url(#sk)"><g transform="translate(24 10)"><rect x="92" y="80" width="150" height="80" rx="4" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Smash in: a film slate with shark teeth is about to snap shut on the cat">
+<g filter="url(#sk)"><g transform="translate(26 44) scale(.78)"><rect x="92" y="80" width="150" height="80" rx="4" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M100 104h134M100 128h134M168 104v48" stroke="#fff" stroke-width="1.4" opacity=".6"/>
 <text x="130" y="98" class="chalk">SCENE</text><text x="204" y="98" class="chalk">TAKE</text>
 <text x="167" y="148" class="chalk big">Take 1</text>
 <rect x="92" y="66" width="150" height="14" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M110 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M124 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M138 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M152 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M166 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M180 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M194 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M208 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M222 66l7-10 7 10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/>
 <g transform="rotate(-20 92 66)"><g transform="translate(86 52)"><rect x="6" y="0" width="150" height="14" fill="#1b1a18" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M20 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M34 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M48 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M62 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M76 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M90 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M104 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M118 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/><path d="M132 14l7 10 7-10z" fill="#fff" stroke="#1b1a18" stroke-width="1.6" stroke-linejoin="round"/>
 <circle cx="24" cy="7" r="3.2" fill="#fff"/><path d="M96 0Q104 -26 124 -30Q118 -12 126 0Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
-<path transform="translate(-150 -22) scale(1.5)" d="M270 30l6 14 14-6-8 13 13 6-14 4 4 14-12-8-8 12-2-14-14 2 10-10-10-10 14 0z" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M62 118l-18-7M58 134h-20M62 150l-18 7" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g>
-<text x="263" y="60" class="cue fx" transform="rotate(-8 263 60)" style="fill:#fff;stroke:#1b1a18;stroke-width:3.5px;paint-order:stroke;font-size:14px">SNAP!</text></svg><p class="say" data-c="comic.shots.3.line" style="left:4%;top:4%;width:31%">And on websites, empathy is <strong>ACTION</strong>.</p><p class="say s2" data-c="comic.shots.3.line2" data-opt style="right:4%;bottom:6%;width:40%"></p></div>
-   <figcaption><p class="act" data-c="comic.shots.3.action">SMASH IN: a slate snaps shut like shark jaws.</p></figcaption></figure>
-  <figure class="shot"><div class="sbm"><span data-c="comic.shots.4.shot" data-plain>Shot 5</span><span data-c="comic.shots.4.angle" data-plain data-opt>CU</span></div>
-   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Close-up: the cat's paw clicks a computer mouse and a screen reads The End">
-<g filter="url(#sk)"><rect x="200" y="22" width="108" height="70" rx="6" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M244 92l-4 14h40l-4-14" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="254" y="64" class="theend">The End</text>
-<path d="M276 70l0 16 4-4 4 8 3-1.5-4-8h6z" fill="#fff" stroke="#1b1a18" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M200 152Q216 140 226 124Q236 108 256 106" fill="none" stroke="#1b1a18" stroke-width="2" stroke-dasharray="1 0"/>
-<g transform="translate(0 12)"><path d="M150 172V138Q150 112 176 112Q202 112 202 138V172Z" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M176 112V134M150 134H202" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<path d="M151 134V138Q151 113 175 113V134Z" fill="var(--a)" opacity=".85"/>
-<path d="M156 104l-6-9M170 100l1-11M186 104l6-8" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/></g></g>
-<image href="img/cat-wave.webp" x="0" y="0" width="88.6" height="120" transform="translate(150 72) scale(-1 1)"/>
-</svg><p class="say" data-c="comic.shots.4.line" style="left:4%;top:4%;width:56%">Characters are personas. Pages, scenes.</p><p class="say s2" data-c="comic.shots.4.line2" data-opt style="right:4%;bottom:5%;width:30%">It all <strong>CLICKS.</strong></p></div>
-   <figcaption><p class="act" data-c="comic.shots.4.action">His paw slams the mouse. On screen: THE END.</p></figcaption></figure>
+
+<path d="M218 96l12-8M222 112h14M218 128l12 8" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g>
+<image href="img/cat-arch.webp" x="236" y="86" width="78" height="68.2"/><g filter="url(#sk)"><path d="M228 156H316" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g></svg><div class="sayw" style="left:4%;top:4%;width:44%"><span class="spk" data-c="comic.shots.3.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.3.line" data-opt><strong>AHHHH.</strong> On websites, empathy drives–</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.3.line2" data-opt></p></div><p class="fx" data-c="comic.shots.3.fx" data-plain data-opt style="right:4%;top:6%">ACTION!</p></div>
+   <figcaption><p class="act" data-c="comic.shots.3.action">A film slate with teeth is about to snap shut on him.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.4.shot" data-plain>Shot 5</span><span data-c="comic.shots.4.angle" data-plain data-opt>Med</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Medium shot: the cat, wide awake on his board, shops online on a laptop with an eared mouse while the shark fin closes in">
+<g filter="url(#sk)"><path d="M0 156 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 168 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/>
+<ellipse cx="190" cy="150" rx="118" ry="9" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 150Q18 112 44 104Q38 128 50 150Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M58 124h16M60 136h20M58 112h12" stroke="#1b1a18" stroke-width="2" stroke-linecap="round"/>
+<path d="M92 88H162V132H92Z" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 132H170L176 142H78Z" fill="#dcd8cf" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100 98h30M100 106h20" stroke="#1b1a18" stroke-width="2" stroke-linecap="round"/><rect x="122" y="114" width="32" height="10" rx="5" fill="var(--a)" stroke="#1b1a18" stroke-width="1.6"/>
+<path d="M188 128Q188 118 198 118Q208 118 208 128V138Q208 144 198 144Q188 144 188 138Z" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M198 118V128" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="118" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="206" cy="118" r="5" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="118" r="2" fill="var(--a-soft)"/><circle cx="206" cy="118" r="2" fill="var(--a-soft)"/>
+<path d="M188 136Q176 140 172 138" fill="none" stroke="#1b1a18" stroke-width="2"/>
+<path d="M196 100l-4-8M206 98l2-9M214 104l7-5" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/></g>
+<image href="img/cat-wave.webp" x="206" y="22" width="92.5" height="125"/></svg><div class="sayw" style="left:4%;top:4%;width:62%"><span class="spk" data-c="comic.shots.4.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.4.line" data-opt>Characters are personas. Scenes are pages. Conversion is–</p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.4.line2" data-opt></p></div><p class="fx" data-c="comic.shots.4.fx" data-plain data-opt style="right:5%;top:8%"></p></div>
+   <figcaption><p class="act" data-c="comic.shots.4.action">He wakes up. The shark is still there. And closing in. Frantically, he shops online with his mouse (the one with little ears).</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.5.shot" data-plain>Shot 6</span><span data-c="comic.shots.5.angle" data-plain data-opt>CU</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Close-up: a website button that says Buy jet ski, with the cursor clicking it">
+<g filter="url(#sk)"><rect x="14" y="12" width="292" height="156" rx="8" fill="#fff" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 32H306" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/><circle cx="40" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/><circle cx="52" cy="22" r="3.5" fill="#fff" stroke="#1b1a18" stroke-width="1.6"/>
+<rect x="30" y="52" width="124" height="96" rx="4" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="1.8"/>
+<path d="M30 124q16-6 31 0t31 0t31 0t31 0" fill="none" stroke="#1b1a18" stroke-width="1.6"/>
+<path d="M170 54h80" stroke="#1b1a18" stroke-width="3" stroke-linecap="round"/><path d="M170 64h96" stroke="#1b1a18" stroke-width="1.6" opacity=".5"/>
+<rect x="170" y="108" width="116" height="30" rx="15" fill="var(--a)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M290 140l8 8M292 130l10 0M282 148l0 10" stroke="var(--a)" stroke-width="3" stroke-linecap="round"/></g>
+<use href="#jetski" x="38" y="72" width="108" height="44"/>
+<text x="228" y="128" class="btnt">Buy jet ski &#8594;</text>
+<path d="M276 126l0 22 6-6 5 11 4-2-5-10h9z" fill="#fff" stroke="#1b1a18" stroke-width="2" stroke-linejoin="round"/></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.5.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.5.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.5.line2" data-opt></p></div><p class="fx" data-c="comic.shots.5.fx" data-plain data-opt style="left:57%;top:38%">CLICK</p></div>
+   <figcaption><p class="act" data-c="comic.shots.5.action">Close up on the website button.</p></figcaption></figure>
+  <figure class="shot"><div class="sbm"><span data-c="comic.shots.6.shot" data-plain>Shot 7</span><span data-c="comic.shots.6.angle" data-plain data-opt>Hard cut</span></div>
+   <div class="frame"><svg viewBox="0 0 320 180" role="img" aria-label="Hard cut: the cat rides a jet ski to freedom, leaving the shark behind">
+<g filter="url(#sk)"><circle cx="290" cy="34" r="16" fill="var(--a-soft)" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 150 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.75"/><path d="M13 162 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.60"/><path d="M0 174 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0 q6.5 -4 13.0 0 t13.0 0" fill="none" stroke="#1b1a18" stroke-width="1.6" opacity="0.45"/>
+<path d="M24 150Q30 132 44 128Q40 140 48 150Z" fill="#3a3835" stroke="#1b1a18" stroke-width="2" stroke-linejoin="round"/>
+<path d="M70 126q-14-10-6-24M84 130q-22-2-26-20M96 134q-30 6-40-6" fill="none" stroke="var(--a)" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="62" cy="96" r="3" fill="none" stroke="var(--a)" stroke-width="2"/><circle cx="52" cy="112" r="2.5" fill="none" stroke="var(--a)" stroke-width="2"/>
+<path d="M260 96l18-4M262 110l22 0M258 124l18 4" stroke="#1b1a18" stroke-width="2.4" stroke-linecap="round"/></g>
+<use href="#jetski" x="98" y="94" width="160" height="64"/>
+<image href="img/cat-stretch.webp" x="0" y="0" width="92" height="52.9" transform="translate(212 70) scale(-1 1)"/>
+<text x="118" y="168" class="cue" style="font-size:14px">&#9835;</text></svg><div class="sayw" style="left:4%;top:4%;width:60%"><span class="spk" data-c="comic.shots.6.speaker" data-plain data-opt></span><p class="say" data-c="comic.shots.6.line" data-opt></p></div><div class="sayw s2" style="right:4%;bottom:6%;width:40%"><p class="say" data-c="comic.shots.6.line2" data-opt></p></div><p class="fx" data-c="comic.shots.6.fx" data-plain data-opt style="left:5%;top:7%">WOOOHOOOO</p></div>
+   <figcaption><p class="act" data-c="comic.shots.6.action">Our hero rides to freedom! MUSIC CUE: Blur, “Song 2.”</p></figcaption></figure>
  </div>
+ <p class="fin"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22Q12 4 30 2Q24 12 34 22Z" fill="#3a3835" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/></svg><span data-c="comic.fin" data-plain>Fin.</span></p>
  <p class="trans" data-g="cut">Smash cut to:</p>
 </section>
 
 <style>
-.genres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 28px}
+.genres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 34px}
 .gbtn{position:relative;isolation:isolate;aspect-ratio:1;border:0;background:none;cursor:pointer;font:700 clamp(11px,1.5vw,13px)/1.2 "Paper Mono",monospace;text-transform:uppercase;letter-spacing:.03em;color:var(--ink);display:grid;place-content:center;border-radius:50%}
 .gbtn svg{position:absolute;z-index:-1;inset:0;width:100%;height:100%}
 .gbtn path{fill:#fff;stroke:var(--ink);stroke-width:2.5;transition:fill .3s}
 .gbtn:hover svg{transform:rotate(-5deg)}
 .gbtn[aria-pressed=true] path{fill:var(--c)}
 .gbtn[aria-pressed=true]{color:var(--t,#fff)}
+.gbtn{transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.gbtn{--t:#fff}
+.gbtn .gname{display:block}
+.gbtn .gfeel{display:block;margin-top:3px;font:500 clamp(9.5px,1.2vw,11px)/1.1 "Paper Mono",monospace;text-transform:lowercase;letter-spacing:0;opacity:0;transform:translateY(-3px);transition:opacity .2s,transform .2s}
+.gbtn:hover .gfeel,.gbtn:focus-visible .gfeel,.gbtn[aria-pressed=true] .gfeel{opacity:1;transform:none}
+@media(hover:none){.gbtn .gfeel{opacity:1;transform:none}}
+.gbtn[data-role=minor]{transform:scale(.8)}
+.gbtn .gtag{position:absolute;left:0;right:0;top:calc(100% + 4px);font:700 10px "Paper Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.gbtn[data-role=minor] .gtag{top:calc(100% + 10px)}
+.ghint{margin:-6px 0 22px;font-size:12.5px;color:var(--muted)}
 .browser{border:2.5px solid var(--ink);border-radius:12px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--a);transition:box-shadow .5s}
 .chrome{display:flex;align-items:center;gap:6px;padding:8px 12px;border-bottom:2.5px solid var(--ink);background:#f3efe6;font-size:12px}
 .chrome i{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
@@ -459,11 +507,11 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
 .site small{display:block;font-weight:700;color:var(--a-ink);margin-bottom:8px}
 .site h3{font-size:clamp(24px,3.6vw,32px);line-height:1.1;margin:0 0 18px;letter-spacing:-.01em;min-height:2.2em}
 .site .btn{display:inline-block;background:var(--a);color:var(--on-a);border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:700;transition:background .5s}
-@media(max-width:600px){.genres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.genres{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}}
 </style>
 <section class="scene has-set" id="genre" aria-label="Scene 2">
  <div class="sh"><p class="slug type" data-tod data-c="genres.scene" data-plain>Int. restaurant - night</p><span class="pno">3.</span></div>
- <h2 class="type" data-c="genres.headline" data-plain>How do you want visitors to feel?</h2>
+ <h2 class="type" data-c="genres.headline" data-plain>Picture your audience… what should they feel?</h2>
  <div class="set" aria-hidden="true"><svg viewBox="0 0 210 150">
  <g class="d" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="184" cy="28" r="17" fill="var(--a)"/><path d="M184 2v-4M206 28h5M201 11l4-4M167 11l-4-4" fill="none"/></g>
  <g class="n" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M186 10a20 20 0 1 0 14 30a16 16 0 1 1 -14 -30z" fill="var(--a-soft)"/><path d="M150 18l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="var(--ink)" stroke-width="1"/></g>
@@ -471,12 +519,13 @@ main{color:var(--ink);transition:background-color .4s,color .4s;max-width:780px;
  <rect x="148" y="76" width="10" height="28" rx="2" fill="#fff"/><path d="M153 76v-6" fill="none" stroke-width="2"/><path d="M153 70c-6-6-2-14 0-18c2 4 6 12 0 18z" fill="var(--a)" stroke-width="2"/></g>
 </svg><img src="img/cat-loaf.webp" width="640" height="347" alt="" style="left:30px;top:59px;width:104px"></div>
  <div class="genres" role="group" aria-label="Choose a genre">
-  <button class="gbtn" data-set-genre="action" style="--c:#e0412f"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C76 3 97 22 96 50S75 97 49 96 3 77 4 49 25 5 52 5"/></svg>Action</button>
-  <button class="gbtn" data-set-genre="drama" style="--c:#2d5bd0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M48 5C75 3 96 24 95 51S74 96 48 95 4 75 5 48 24 4 54 6"/></svg>Drama</button>
-  <button class="gbtn" data-set-genre="romance" style="--c:#e4528c"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M51 4C77 5 96 25 96 51S76 96 50 96 4 76 4 50 23 6 47 5"/></svg>Romance</button>
-  <button class="gbtn" data-set-genre="comedy" style="--c:#f7c21b;--t:#1b1a18"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M49 4C76 4 96 23 96 49S77 96 51 96 5 78 4 51 22 5 53 4"/></svg>Comedy</button>
-  <button class="gbtn" data-set-genre="horror" style="--c:#7a3fc0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5C75 4 96 24 95 50S75 96 50 95 5 76 5 50 24 5 50 5"/></svg>Horror</button>
+  <button class="gbtn" data-set-genre="action" style="--c:#e0412f"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4C76 3 97 22 96 50S75 97 49 96 3 77 4 49 25 5 52 5"/></svg><span class="gname">Action</span><small class="gfeel">excitement</small><span class="gtag"></span></button>
+  <button class="gbtn" data-set-genre="drama" style="--c:#2d5bd0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M48 5C75 3 96 24 95 51S74 96 48 95 4 75 5 48 24 4 54 6"/></svg><span class="gname">Drama</span><small class="gfeel">growth</small><span class="gtag"></span></button>
+  <button class="gbtn" data-set-genre="romance" style="--c:#e4528c"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M51 4C77 5 96 25 96 51S76 96 50 96 4 76 4 50 23 6 47 5"/></svg><span class="gname">Romance</span><small class="gfeel">love</small><span class="gtag"></span></button>
+  <button class="gbtn" data-set-genre="comedy" style="--c:#f7c21b;--t:#1b1a18"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M49 4C76 4 96 23 96 49S77 96 51 96 5 78 4 51 22 5 53 4"/></svg><span class="gname">Comedy</span><small class="gfeel">joy</small><span class="gtag"></span></button>
+  <button class="gbtn" data-set-genre="horror" style="--c:#7a3fc0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5C75 4 96 24 95 50S75 96 50 95 5 76 5 50 24 5 50 5"/></svg><span class="gname">Horror</span><small class="gfeel">fear</small><span class="gtag"></span></button>
  </div>
+ <p class="ghint" data-c="genres.hint">Tap one for the main feeling. Tap a second to blend in a little of another.</p>
  <div class="browser" aria-live="polite">
   <div class="chrome"><i></i><i></i><i></i><span>whiskerandco.vet</span></div>
   <div class="site"><small data-g="feel">Feeling: excitement</small><h3 id="sampleH">Every second counts. Our team is already moving.</h3><span class="btn" data-g="btn">Get help now</span></div>
@@ -624,7 +673,7 @@ function type(el,speed){return new Promise(res=>{
   if(i>=full.length){clearInterval(el._t);bangify(el);setTimeout(()=>el.classList.remove('typing'),600);res()}},speed||(full.length>24?30:48));
 })}
 /* edit mode: saved rewrites (this browser only) */
-const EDS='.tag,.by,.how,.scene h2,.slug,.bub,.cap,.act,.say,.note,.crew,.trans:not([data-g]),.credits p:not(.cr),.credits small,.dl .cta,#work .cta';
+const EDS='.tag,.by,.how,.scene h2,.slug,.bub,.cap,.act,.ghint,.say,.fx,.spk,.fin span,.note,.crew,.trans:not([data-g]),.credits p:not(.cr),.credits small,.dl .cta,#work .cta';
 const OK_TAGS={STRONG:1,EM:1,B:1,I:1,BR:1};
 const clean=html=>{const t=document.createElement('template');t.innerHTML=html;const out=document.createElement('div');
  const walk=(src,dst)=>src.childNodes.forEach(n=>{if(n.nodeType===3)dst.append(n.textContent);else if(n.nodeType===1){
@@ -703,6 +752,17 @@ lay();
 
 /* genre */
 const sampleH=$('sampleH');
+let minor='';try{minor=localStorage.getItem('sf-minor')||''}catch(e){}
+let fresh=!minor;
+const gcol=g=>{const b=document.querySelector('.gbtn[data-set-genre="'+g+'"]');return b?b.style.getPropertyValue('--c'):''};
+function paintBlend(){
+ const major=root.dataset.genre;if(minor===major||!G[minor])minor='';
+ document.querySelectorAll('.gbtn').forEach(b=>{const g=b.dataset.setGenre,r=g===major?'major':g===minor?'minor':'';b.dataset.role=r;b.setAttribute('aria-pressed',!!r);b.querySelector('.gtag').textContent=r});
+ const d=G[major],m=minor&&G[minor];
+ document.querySelectorAll('[data-g=feel]').forEach(el=>el.textContent='Feeling: '+d.feel+(m?' + a little '+m.feel:''));
+ document.querySelectorAll('[data-g=btn]').forEach(el=>{el.textContent=m?m.btn:d.btn;el.style.background=m?gcol(minor):'';el.style.color=m&&minor==='comedy'?'#1b1a18':''});
+ try{localStorage.setItem('sf-minor',minor)}catch(e){}
+}
 function setGenre(g,user){
  if(!G[g])g='action';const d=G[g];root.dataset.genre=g;
  document.querySelectorAll('[data-set-genre]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.setGenre===g));
@@ -712,8 +772,15 @@ function setGenre(g,user){
  $('hat').innerHTML=`<g class="hat" fill="var(--a)" stroke="#1b1a18" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">${d.hat}</g>`;
  sampleH.textContent=d.h;delete sampleH.dataset.full;if(user)type(sampleH,22);
  try{localStorage.setItem('sf-genre',g)}catch(e){}
+ paintBlend();
 }
 document.addEventListener('click',e=>{
+ const gb=e.target.closest('.gbtn');if(gb){const g=gb.dataset.setGenre,major=root.dataset.genre;
+  if(g===major){if(minor){const m=minor;minor='';fresh=false;setGenre(m,true)}}
+  else if(g===minor){minor='';paintBlend()}
+  else if(fresh){fresh=false;setGenre(g,true)}
+  else{minor=g;paintBlend()}
+  return}
  const b=e.target.closest('[data-set-genre]');if(b){setGenre(b.dataset.setGenre,true);return}
  const s=e.target.closest('[data-soon]');if(s){e.preventDefault();const t=$('toast');t.textContent='Pack #1 is still in the edit bay. Check back soon.';t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2800)}
 });

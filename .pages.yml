@@ -134,6 +134,9 @@ content:
           - name: headline
             label: Headline
             type: string
+          - name: story_button
+            label: Story mode button
+            type: string
           - name: download_button
             label: Download button
             type: string

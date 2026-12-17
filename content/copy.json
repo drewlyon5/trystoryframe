@@ -171,7 +171,8 @@
         "title": "Big finish",
         "prompt": "One clear next step."
       }
-    ]
+    ],
+    "story_button": "Enter Story mode →"
   },
   "cta": {
     "scene": "Ext. racetrack",

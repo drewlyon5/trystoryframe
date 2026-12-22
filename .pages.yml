@@ -22,7 +22,7 @@ content:
             label: Scroll link
             type: string
       - name: comic
-        label: 2. Storyboards (beach)
+        label: 2. Storyboard (movie theater)
         type: object
         fields:
           - name: scene
@@ -36,44 +36,15 @@ content:
             label: Storyboard shots (in order)
             type: object
             list: true
-            description: 'The drawings stay the same; only the words change.'
+            description: 'Three frames. The drawings stay the same; only the words change.'
             fields:
-              - name: shot
-                label: Shot label
-                type: string
               - name: angle
-                label: Camera angle
+                label: Camera angle (pencil label)
                 type: string
-              - name: speaker
-                label: Speaker
-                type: string
-                description: 'Optional. Small name above the dialogue on the board.'
               - name: line
-                label: Dialogue (on the board)
-                type: text
-                description: 'Keep it short. **Bold** turns a word the tone color.'
-              - name: speaker2
-                label: Second speaker (optional)
+                label: Caption
                 type: string
-              - name: line2
-                label: Second dialogue (right side of the board)
-                type: string
-                description: 'Optional.'
-              - name: fx
-                label: Accent text on the board
-                type: text
-                description: 'Optional. Big handwritten word on the drawing, e.g. ACTION! A new line stacks it.'
-              - name: fx2
-                label: Second accent text on the board
-                type: string
-                description: 'Optional. On shot 1 this is PHEW, beside the cat.'
-              - name: action
-                label: Stage direction (beside the board)
-                type: text
-                description: 'What happens in the shot. Shown beside the board.'
-          - name: fin
-            label: Closing line
-            type: string
+                description: 'One short line. **Bold** turns words the tone color.'
       - name: genres
         label: 3. Pick a feeling (restaurant)
         type: object
@@ -83,9 +54,6 @@ content:
             type: string
           - name: headline
             label: Headline
-            type: string
-          - name: hint
-            label: Helper line under the circles
             type: string
           - name: note
             label: Note under the sample site
@@ -136,9 +104,6 @@ content:
             type: string
           - name: story_button
             label: Story mode button
-            type: string
-          - name: download_button
-            label: Download button
             type: string
           - name: cards
             label: Index cards

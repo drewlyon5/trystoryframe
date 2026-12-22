@@ -6,77 +6,22 @@
     "read_link": "Read"
   },
   "comic": {
-    "scene": "Ext. beach",
-    "headline": "The inspiration...",
+    "scene": "Int. movie theater",
+    "headline": "Why screenwriting?",
     "shots": [
       {
-        "shot": "Shot 1",
         "angle": "Wide",
-        "speaker": "",
-        "line": "I just read **EVERY** screenwriting book.\nWhyyyy, you ask?",
-        "speaker2": "",
-        "line2": "",
-        "fx": "DUN NUH",
-        "fx2": "PHEW",
-        "action": "Tired from reading, our hero dozes. Meanwhile, a shark circles. Uh-oh, GREAT WHITEr’s block."
+        "line": "Movies are **empathy machines.**"
       },
       {
-        "shot": "Shot 2",
-        "angle": "Dream",
-        "speaker": "Ebert",
-        "line": "Movies are **empathy machines.**",
-        "speaker2": "Siskel",
-        "line2": "**AHHH.** Empathy drives–",
-        "fx": "",
-        "fx2": "",
-        "action": "Sound asleep, our hero dreams he’s on Siskel & Ebert."
+        "angle": "Close up",
+        "line": "We feel what the hero feels."
       },
       {
-        "shot": "Shot 3",
-        "angle": "Dream · smash in",
-        "speaker": "",
-        "line": "",
-        "speaker2": "",
-        "line2": "",
-        "fx": "ACTION!",
-        "fx2": "",
-        "action": "A film slate with teeth snaps shut, waking our hero."
-      },
-      {
-        "shot": "Shot 4",
-        "angle": "Med",
-        "speaker": "",
-        "line": "On websites… characters are personas, scenes pages, conversion is–",
-        "speaker2": "",
-        "line2": "",
-        "fx": "",
-        "fx2": "",
-        "action": "The shark closes in! Frantically, our hero shops online with his mouse."
-      },
-      {
-        "shot": "Shot 5",
-        "angle": "Closer up",
-        "speaker": "",
-        "line": "",
-        "speaker2": "",
-        "line2": "",
-        "fx": "A CLICK!",
-        "fx2": "",
-        "action": "CLOSE UP on website button. Buy now!"
-      },
-      {
-        "shot": "Shot 6",
-        "angle": "Hard cut",
-        "speaker": "",
-        "line": "",
-        "speaker2": "",
-        "line2": "",
-        "fx": "WOOO\nHOOOOO",
-        "fx2": "",
-        "action": "Our hero rides to freedom! MUSIC: Blur, “Song 2.”"
+        "angle": "Closer",
+        "line": "And empathy drives **action!**"
       }
-    ],
-    "fin": "Fin."
+    ]
   },
   "genres": {
     "scene": "Int. restaurant",
@@ -103,13 +48,11 @@
         "headline": "That limp isn’t going to fix itself.",
         "button": "Book a checkup"
       }
-    },
-    "hint": "Pick a major feeling, then an optional minor. Tap the minor again to clear it."
+    }
   },
   "prompts": {
     "scene": "Int. attic",
     "headline": "Write a whole website in 12 prompts.",
-    "download_button": "Download pack #1",
     "cards": [
       {
         "act": "Act 1: Home",

@@ -5,7 +5,7 @@ Marketing site for trystoryframe.com. Plain static files: no build step.
 - `index.html`: the site
 - `content/copy.json`: all site copy (edit it in Pages CMS)
 - `.pages.yml`: the Pages CMS form for `content/copy.json`
-- `fonts/`, `img/`: fonts and cat artwork
+- `fonts/`, `img/`: fonts and sticker artwork
 
 ## Editing copy
 

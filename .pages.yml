@@ -36,10 +36,10 @@ content:
             label: Storyboard shots (in order)
             type: object
             list: true
-            description: 'Three frames. The drawings stay the same; only the words change.'
+            description: 'Four frames. The drawings stay the same; only the words change.'
             fields:
               - name: angle
-                label: Camera angle (pencil label)
+                label: Camera angle
                 type: string
               - name: line
                 label: Caption

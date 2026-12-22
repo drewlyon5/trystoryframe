@@ -10,16 +10,20 @@
     "headline": "Why screenwriting?",
     "shots": [
       {
-        "angle": "Wide",
-        "line": "Movies are **empathy machines.**"
+        "angle": "Wide:",
+        "line": "Roger Ebert said movies are **empathy machines...**"
       },
       {
-        "angle": "Close up",
+        "angle": "Reverse:",
         "line": "We feel what the hero feels."
       },
       {
-        "angle": "Closer",
-        "line": "And empathy drives **action!**"
+        "angle": "Close up:",
+        "line": "Because we care, we take action."
+      },
+      {
+        "angle": "Wide:",
+        "line": "Same for websites. Tell a good story and your visitors act!"
       }
     ]
   },
